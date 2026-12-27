@@ -6,7 +6,8 @@ year: "2024"
 color: pink
 context: Course project at BUET
 numbers: []
-links: []
+links:
+  - { label: See the project files, url: "https://github.com/iliasr479/Bengali-Voice-Login" }
 gallery: []
 ---
 A signal-processing pipeline in MATLAB that compares a Bengali voice sample with stored recordings before allowing access. It was built as a model of a bank security step.

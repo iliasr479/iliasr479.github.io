@@ -8,7 +8,8 @@ context: Course project at BUET
 image: /uploads/hamming-correction.webp
 imageAlt: The error correction panel, breadboards with red and green lights and many jumper wires
 numbers: []
-links: []
+links:
+  - { label: See the project files, url: "https://github.com/iliasr479/Hamming-Code-Error-Correction" }
 gallery:
   - { image: /uploads/hamming-parity.webp, caption: The lights that show the received parity bits }
 ---

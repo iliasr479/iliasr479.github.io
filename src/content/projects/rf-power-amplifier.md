@@ -14,7 +14,7 @@ numbers:
   - { label: Saturated output, value: 17 dBm }
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/ICECTE69292.2026.11429413" }
-  - { label: See the design files, url: "https://github.com/mohammad-al-hosan/Class_A_RF_Power_Amplifier_433MHz" }
+  - { label: See the design files, url: "https://github.com/iliasr479/Class-A-RF-Power-Amplifier-433MHz" }
 gallery:
   - { image: /uploads/rf-gain.webp, caption: "Simulated gain against frequency, peaking at 433 MHz" }
 ---
