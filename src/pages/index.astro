@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import MacDemo from '../components/MacDemo.astro';
+import Lattice from '../components/Lattice.astro';
+import profile from '../data/profile.json';
+import { getProjects, getPublications, getNews, monthYear } from '../lib';
+
+const projects = await getProjects();
+const publications = await getPublications();
+const news = (await getNews()).slice(0, 5);
+const review = publications.filter((p) => p.data.status === 'Under review').length;
+const done = publications.length - review;
+// The first three projects (by their order number) are the ones shown large.
+const top = projects.slice(0, 3);
+const tiles = [
+  ['Research', '/research/', 'pink', 'AI accelerators, in-memory computing, and what comes after', true],
+  ['Publications', '/publications/', 'teal', `${done} papers out${review ? `, ${review} more under review` : ''}`, false],
+  ['Projects', '/projects/', 'yellow', 'MAC unit, 2D gas sensor, RF amplifier, smart helmet and more', true],
+  ['Teaching', '/teaching/', 'violet', 'Physics for school and admission students, in Bengali', false],
+  ['Leadership', '/leadership/', 'blue', 'IEEE, media club and environment work at BUET', false],
+  ['About me', '/about/', 'orange', 'How I got here, and life outside the lab', false],
+  ['CV', '/cv/', 'violet', 'Read it here or download the PDF', false],
+] as const;
+---
+<Base>
+  <section class="wrap hero">
+    <h1>{profile.headline}</h1>
+    <p>{profile.intro}</p>
+  </section>
+
+  <nav class="wrap" aria-label="Site map, drawn as a chip" style="padding-bottom:60px">
+    <div class="die">
+      <div class="pads" aria-hidden="true"></div>
+      <div class="floorplan">
+        {tiles.map(([label, href, color, text, tall]) => (
+          <a class:list={['tile', color, { tall }]} href={href}><b>{label}</b><span>{text}</span></a>
+        ))}
+      </div>
+      <div class="pads" aria-hidden="true"></div>
+    </div>
+  </nav>
+
+  {top.map((project, i) => {
+    const p = project.data;
+    return (
+      <>
+        <section class={`band ${p.color}`}>
+          <div class="wrap split">
+            <div class="shot">
+              {p.image ? <img src={p.image} alt={p.imageAlt ?? ''} loading={i ? 'lazy' : 'eager'} /> : project.id === 'ws2-gas-sensing' ? <Lattice /> : null}
+              {p.image && p.imageCaption && <p class="cap">{p.imageCaption}</p>}
+            </div>
+            <div>
+              <h2>{p.title}</h2>
+              <p>{p.summary}</p>
+              {p.numbers.length > 0 && <dl class="facts">{p.numbers.map((n) => <div><dt>{n.label}</dt><dd>{n.value}</dd></div>)}</dl>}
+              <a class="button dark" href={`/projects/${project.id}/`}>See the project</a>
+            </div>
+          </div>
+        </section>
+        {project.id === 'mac-unit' && <section class="wrap section"><MacDemo /></section>}
+      </>
+    );
+  })}
+
+  <section class="wrap section">
+    <h2>News</h2>
+    <ul class="news">
+      {news.map(({ data }) => (
+        <li><time datetime={data.date.toISOString().slice(0, 10)}>{monthYear(data.date)}</time><span>{data.link ? <a href={data.link}>{data.title}</a> : data.title}</span></li>
+      ))}
+    </ul>
+  </section>
+</Base>

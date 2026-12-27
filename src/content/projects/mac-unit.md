@@ -1,0 +1,53 @@
+---
+title: A MAC unit, built twice
+summary: The same multiply-accumulate design, taken to layout on a commercial 45 nm flow and on an open-source 130 nm flow, then compared.
+order: 1
+year: "2026"
+color: pink
+context: Paper presented at ICECE 2026
+team: Mohammad Al Hosan Kanon, Ilias Ahmad, Sheikh Tariful Islam, Nafis Sadik, Sohan Ahmed Rifat, Md. Alamgir Islam, Archishman Sarkar
+role: I wrote most of the RTL, ran the output-delay sweep, reran the 8-bit and 32-bit sweeps in both flows for the reviewers, and gave the talk.
+image: /uploads/mac-openroad-chip.webp
+imageAlt: Chip layout of the MAC unit from the OpenROAD flow, with a ring of pads around the core
+imageCaption: The 130 nm version from the open-source flow, with its pad ring
+numbers:
+  - { label: Clock, value: 100 MHz }
+  - { label: "Core density, 45 nm", value: "94.5%" }
+  - { label: DRC errors, value: "0" }
+links:
+  - { label: Open the dataset, url: "https://doi.org/10.17632/9h996rshsm.2" }
+gallery:
+  - { image: /uploads/mac-cadence-layout.webp, caption: "Final layout from the commercial flow, 45 nm, 47 × 47 µm" }
+  - { image: /uploads/mac-openroad-core.webp, caption: "The same design from the open-source flow, 130 nm, core only" }
+---
+A multiply-accumulate unit multiplies two numbers and adds the result to a running total. AI workloads are mostly this one step, repeated billions of times, so it is a good place to learn how a chip is really made.
+
+## The design
+
+The unit has a parameterized width, signed and unsigned modes, a three-stage datapath and a ready/valid handshake. At 16 bits it carries a 40-bit accumulator. A constrained-random testbench reached all 288 cross-coverage bins in 50,000 cycles.
+
+## How tight can the core get?
+
+In the commercial flow we kept shrinking the core until timing failed. The best size that still met timing was 47 × 47 µm.
+
+| Core side | Density | Timing |
+| --- | --- | --- |
+| 53 µm | 73.0% | Met |
+| 51 µm | 81.6% | Met |
+| 49 µm | 87.2% | Met |
+| 48 µm | 89.4% | Met |
+| **47 µm** | **94.5%** | **Met** |
+| 46 µm | 98.4% | Failed by 0.406 ns |
+
+## Two flows, one design
+
+| | Commercial, 45 nm | Open source, 130 nm |
+| --- | --- | --- |
+| Tools | Cadence Genus and Innovus | Yosys and OpenROAD |
+| Process kit | GPDK045 | IHP SG13G2 |
+| Cells after synthesis, 16-bit | 778 | 3,652 |
+| RTL to layout | about 1.5 hours | about 7 minutes |
+
+The gap in cell count grows with width: 3.7 times at 8 bits, 4.7 at 16 and 6.1 at 32. The two processes are different, so these numbers compare whole flows, not tools alone.
+
+These are finished layouts, not manufactured chips.

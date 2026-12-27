@@ -1,0 +1,17 @@
+---
+title: Floor-cleaning robot
+summary: A small mopping robot that runs by itself or by Bluetooth from a phone.
+order: 6
+year: "2025"
+color: violet
+context: Paper at IEEE RAAICON 2025
+team: Mohammad Al Hosan Kanon, Ilias Ahmad, D. A. Saha, M. Al Amin, N. Tasnim, P. Mobarak
+image: /uploads/floor-robot.webp
+imageAlt: Top view of the four-wheeled robot with two spinning mop heads at the front
+numbers: []
+links:
+  - { label: Read the paper, url: "https://doi.org/10.1109/RAAICON69033.2025.11502377" }
+  - { label: See the code, url: "https://github.com/iliasr479/Mop-Bot-An-Autonomous-Floor-Cleaner" }
+gallery: []
+---
+Two spinning mop heads sit at the front of a four-wheeled base. In automatic mode the robot finds its own way. In manual mode a person drives it over Bluetooth.

@@ -1,0 +1,40 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Lattice from '../../components/Lattice.astro';
+import MacDemo from '../../components/MacDemo.astro';
+import { getProjects } from '../../lib';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project, i) => ({ params: { id: project.id }, props: { project, next: projects[(i + 1) % projects.length] } }));
+}
+const { project, next } = Astro.props;
+const p = project.data;
+const { Content } = await render(project);
+---
+<Base title={p.title} description={p.summary} image={p.image}>
+  <PageHead title={p.title} color={p.color} text={p.summary} />
+  <article class="wrap body">
+    <div class="columns">
+      <div class="prose"><Content /></div>
+      <aside class="side">
+        {p.image && <figure style="margin-bottom:26px"><a href={p.image}><img src={p.image} alt={p.imageAlt ?? p.title} /></a>{p.imageCaption && <figcaption>{p.imageCaption}</figcaption>}</figure>}
+        {!p.image && project.id === 'ws2-gas-sensing' && <div style="margin-bottom:26px"><Lattice /></div>}
+        <dl>
+          {p.context && <><dt>Where it stands</dt><dd>{p.context}</dd></>}
+          {p.role && <><dt>My part</dt><dd>{p.role}</dd></>}
+          {p.team && <><dt>Team</dt><dd>{p.team}</dd></>}
+          {!p.context?.includes(p.year) && <><dt>Year</dt><dd>{p.year}</dd></>}
+          {p.links.length > 0 && <><dt>Links</dt><dd><ul>{p.links.map((l) => <li><a href={l.url}>{l.label}</a></li>)}</ul></dd></>}
+        </dl>
+      </aside>
+    </div>
+    {p.gallery.length > 0 && (
+      <div class="gallery">{p.gallery.map((g) => <figure><a href={g.image}><img src={g.image} alt={g.caption} loading="lazy" /></a><figcaption>{g.caption}</figcaption></figure>)}</div>
+    )}
+    {project.id === 'mac-unit' && <div class="more"><MacDemo /></div>}
+    <p class="more">Next project: <a href={`/projects/${next.id}/`}>{next.data.title}</a></p>
+  </article>
+</Base>

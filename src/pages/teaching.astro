@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import EntryList from '../components/EntryList.astro';
+import data from '../data/teaching.json';
+---
+<Base title="Teaching" description="Teaching work by Ilias Ahmad.">
+  <PageHead title="Teaching" color="violet" />
+  <div class="wrap body"><EntryList items={data.items} /></div>
+</Base>

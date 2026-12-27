@@ -1,0 +1,22 @@
+---
+import { getPublications, getProjects, monthYear } from '../lib';
+const { heading: H = 'h2', underReview } = Astro.props;
+const shown = new Set((await getProjects()).map((p) => p.id));
+const items = (await getPublications()).filter((p) => (p.data.status === 'Under review') === underReview);
+const mine = (authors: string) => authors.split(/(I\. Ahmad)/);
+---
+<ul class="entries">
+  {items.map(({ data: p }) => (
+    <li>
+      <H>{p.title}</H>
+      <p>{mine(p.authors).map((part) => part === 'I. Ahmad' ? <strong>{part}</strong> : part)}</p>
+      <p class="meta">{[p.venue, p.status === 'Under review' ? 'Under review' : monthYear(p.date), p.note].filter(Boolean).join('. ')}</p>
+      {(p.link || (p.project && shown.has(p.project))) && (
+        <p class="links no-print">
+          {p.link && <a href={p.link}>Read the paper</a>}
+          {p.project && shown.has(p.project) && <a href={`/projects/${p.project}/`}>See the project</a>}
+        </p>
+      )}
+    </li>
+  ))}
+</ul>

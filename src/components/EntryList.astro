@@ -1,0 +1,14 @@
+---
+interface Item { role?: string; title?: string; place?: string; dates?: string; text?: string; url?: string }
+interface Props { items: Item[]; heading?: 'h2' | 'h3' }
+const { items, heading: H = 'h2' } = Astro.props;
+---
+<ul class="entries">
+  {items.map((e) => (
+    <li>
+      <H>{e.role ?? e.title}</H>
+      {(e.place || e.dates) && <p class="meta">{e.place && (e.url ? <a href={e.url}>{e.place}</a> : e.place)}{e.place && e.dates && ', '}{e.dates}</p>}
+      {e.text && <p>{e.text}</p>}
+    </li>
+  ))}
+</ul>

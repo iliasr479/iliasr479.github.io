@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import profile from '../data/profile.json';
+---
+<Base title="About me" description={`About ${profile.name}.`}>
+  <PageHead title="About me" color="orange" />
+  <div class="wrap body">
+    <div class:list={[{ columns: profile.photo }]}>
+      <div class="prose">
+        {profile.about.split(/\n\s*\n/).map((t) => <p>{t}</p>)}
+        <p>{profile.lookingFor}. The best way to reach me is <a href={`mailto:${profile.email}`}>by email</a>.</p>
+      </div>
+      {profile.photo && <img src={profile.photo} alt={`Portrait of ${profile.name}`} />}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,10 @@
+{
+  "question": "How do we feed the multiplier without moving so much data?",
+  "intro": "In today's AI hardware, much of the time and energy goes into moving data to and from memory, not into the arithmetic. I want to help build AI hardware that is more efficient, faster and more reliable.",
+  "topics": [
+    { "title": "AI accelerators", "text": "Chips built for one kind of job can do it with far less waste than a general processor. I am interested in the compute array and in the dataflow that keeps it busy.", "state": "Working on it now" },
+    { "title": "In-memory computing", "text": "If moving data is the expensive part, one answer is to do the arithmetic where the data already sits. This is part of my work as a research assistant with Prof. A. B. M. Harun-Ur-Rashid at BUET.", "state": "Working on it now" },
+    { "title": "Chiplets", "text": "A single die can only grow so far. Splitting a system into smaller dies that work together is one way past that limit.", "state": "Where I want to go" },
+    { "title": "Photonic processors", "text": "Light can carry data, and do some of the computing, in ways that wires cannot. My undergraduate major was Electronics and Photonics.", "state": "Where I want to go" }
+  ]
+}

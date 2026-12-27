@@ -1,0 +1,26 @@
+---
+const { legend = true } = Astro.props;
+// Schematic top view of one WS2 layer: tungsten and sulfur alternate on a honeycomb.
+const a = 58, w = [], s = [], bonds = [];
+const d = a / Math.sqrt(3);
+for (let r = 0; r < 6; r++) for (let c = -1; c < 9; c++) {
+  const x = 30 + c * a + (r % 2) * a / 2, y = 46 + r * a * Math.sqrt(3) / 2;
+  if (x < 10 || x > 470) continue;
+  w.push([x, y]);
+  s.push([x, y - d]);
+  bonds.push([x, y, x, y - d]);
+  for (const k of [-1, 1]) bonds.push([x, y, x + k * a / 2, y + d / 2]);
+}
+const dopant = s.reduce((m, p) => Math.hypot(p[0] - 240, p[1] - 165) < Math.hypot(m[0] - 240, m[1] - 165) ? p : m);
+---
+<svg viewBox="0 0 480 330" role="img" aria-label="Drawing of a single layer of tungsten disulfide with one iridium atom in it" style="display:block;width:100%;background:#0c2b2b">
+  {bonds.map(([x1, y1, x2, y2]) => <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#3f8a83" stroke-width="5" />)}
+  {w.map(([x, y]) => <circle cx={x} cy={y} r="10" fill="#8cc8ff" />)}
+  {s.map(([x, y]) => <circle cx={x} cy={y} r="7.5" fill="#ffd45e" />)}
+  <circle cx={dopant[0]} cy={dopant[1]} r="14" fill="#ff86a8" stroke="#fff" stroke-width="3" />
+</svg>
+{legend && <p class="key"><i style="background:#8cc8ff"></i>Tungsten <i style="background:#ffd45e"></i>Sulfur <i style="background:#ff86a8"></i>Iridium</p>}
+<style>
+  .key { margin: 12px 0 0; font-size: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+  i { width: 14px; height: 14px; border-radius: 50%; border: 1px solid #0c2b2b; margin-left: 10px; } i:first-child { margin-left: 0; }
+</style>

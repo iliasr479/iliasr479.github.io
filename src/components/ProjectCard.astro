@@ -1,0 +1,12 @@
+---
+import Lattice from './Lattice.astro';
+const { project, heading: H = 'h2' } = Astro.props;
+const { title, summary, image, year, color, context } = project.data;
+const lattice = !image && project.id === 'ws2-gas-sensing';
+const when = context?.includes(year) ? context : [context, year].filter(Boolean).join(', ');
+---
+<a class:list={['card', color, { plain: !image && !lattice }]} href={`/projects/${project.id}/`}>
+  {image && <img src={image} alt="" loading="lazy" />}
+  {lattice && <span class="art" aria-hidden="true"><Lattice legend={false} /></span>}
+  <div><H>{title}</H>{summary}<small>{when}</small></div>
+</a>

@@ -1,0 +1,198 @@
+media:
+  input: public/uploads
+  output: /uploads
+  categories: [image, document]
+
+content:
+  - name: news
+    label: News
+    type: collection
+    path: src/content/news
+    filename: '{year}-{month}-{day}-{hour}{minute}{second}.md'
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: What happened, type: string, required: true, description: One short sentence. The five newest show on the home page. }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: link, label: Link, type: string, description: Optional. A full web address, or a page here such as /projects/mac-unit/ }
+
+  - name: publications
+    label: Publications
+    type: collection
+    path: src/content/publications
+    filename: '{year}-{primary}.md'
+    view:
+      fields: [title, status, date]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: authors, label: Authors, type: string, required: true, description: "Write your own name as I. Ahmad and it turns bold." }
+      - { name: venue, label: Conference or journal, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: status
+        label: Status
+        type: select
+        required: true
+        options:
+          values: [Published, Presented, Accepted, Under review]
+      - { name: note, label: Note, type: string, description: "Optional, for example: First author." }
+      - { name: link, label: Link to the paper, type: string, description: Optional. Best is the DOI, starting with https://doi.org/ }
+      - { name: project, label: Matching project, type: string, description: "Optional. The last part of the project's address, for example mac-unit" }
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: src/content/projects
+    filename: '{primary}.md'
+    view:
+      fields: [title, year, order]
+      primary: title
+      sort: [order, year, title]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: summary, label: One-sentence summary, type: text, required: true }
+      - { name: order, label: Position, type: number, required: true, default: 50, description: "Smaller numbers come first. Positions 1, 2 and 3 are shown large on the home page." }
+      - { name: year, label: Year, type: string, required: true }
+      - name: color
+        label: Color
+        type: select
+        required: true
+        default: violet
+        options:
+          values: [pink, teal, yellow, violet, blue, orange]
+      - { name: hidden, label: Hide this project, type: boolean, default: false, description: Hides it from the site without deleting anything. }
+      - { name: context, label: Where it stands, type: string, description: "For example: Paper at IEEE QPAIN 2026" }
+      - { name: team, label: Team, type: text }
+      - { name: role, label: Your part, type: text }
+      - { name: image, label: Main picture, type: image }
+      - { name: imageAlt, label: What the picture shows, type: string, description: Read aloud to people who cannot see the picture. }
+      - { name: imageCaption, label: Caption under the main picture, type: string }
+      - name: numbers
+        label: Key numbers
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Name, type: string, required: true }
+          - { name: value, label: Value, type: string, required: true }
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Text, type: string, required: true }
+          - { name: url, label: Address, type: string, required: true }
+      - name: gallery
+        label: More pictures
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Picture, type: image, required: true }
+          - { name: caption, label: Caption, type: string, required: true }
+      - { name: body, label: Full description, type: rich-text }
+
+  - name: profile
+    label: Your details
+    type: file
+    path: src/data/profile.json
+    format: json
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: headline, label: Big headline, type: string, required: true }
+      - { name: intro, label: Text beside the headline, type: text, required: true }
+      - { name: lookingFor, label: What you are looking for, type: string, required: true }
+      - { name: affiliation, label: Department and university, type: string, required: true }
+      - { name: location, label: City and country, type: string, required: true }
+      - { name: email, label: Public email, type: string, required: true }
+      - { name: scholar, label: Google Scholar, type: string }
+      - { name: github, label: GitHub, type: string }
+      - { name: linkedin, label: LinkedIn, type: string }
+      - { name: orcid, label: ORCID, type: string }
+      - { name: photo, label: Portrait, type: image }
+      - { name: about, label: About me text, type: text, required: true }
+
+  - name: research
+    label: Research page
+    type: file
+    path: src/data/research.json
+    format: json
+    fields:
+      - { name: question, label: Main question, type: string, required: true }
+      - { name: intro, label: Introduction, type: text, required: true }
+      - name: topics
+        label: Topics
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Topic, type: string, required: true }
+          - { name: text, label: Text, type: text, required: true }
+          - { name: state, label: Where you are with it, type: string, required: true }
+
+  - name: teaching
+    label: Teaching
+    type: file
+    path: src/data/teaching.json
+    format: json
+    fields:
+      - name: items
+        label: Entries, newest first
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Role, type: string, required: true }
+          - { name: place, label: Where, type: string, required: true }
+          - { name: dates, label: Dates, type: string, required: true }
+          - { name: text, label: What you did, type: text }
+          - { name: url, label: Website, type: string }
+
+  - name: leadership
+    label: Leadership
+    type: file
+    path: src/data/leadership.json
+    format: json
+    fields:
+      - name: items
+        label: Entries, newest first
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Role, type: string, required: true }
+          - { name: place, label: Where, type: string, required: true }
+          - { name: dates, label: Dates, type: string, required: true }
+          - { name: text, label: What you did, type: text }
+
+  - name: cv
+    label: CV details
+    type: file
+    path: src/data/cv.json
+    format: json
+    fields:
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields: &entry
+          - { name: title, label: Title, type: string, required: true }
+          - { name: place, label: Where, type: string }
+          - { name: dates, label: Dates, type: string }
+          - { name: text, label: Details, type: text }
+      - { name: experience, label: Research and training, type: object, list: true, fields: *entry }
+      - name: awards
+        label: Awards
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Award, type: string, required: true }
+          - { name: dates, label: Year, type: string }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Group, type: string, required: true }
+          - { name: text, label: Skills, type: text, required: true }

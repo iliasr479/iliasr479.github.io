@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import research from '../data/research.json';
+import { getProjects } from '../lib';
+const projects = (await getProjects()).slice(0, 3);
+const colors = ['pink', 'teal', 'yellow', 'violet', 'blue', 'orange'];
+---
+<Base title="Research" description={research.intro}>
+  <PageHead title={research.question} color="pink" text={research.intro} />
+  <div class="wrap body">
+    <div class="topics">
+      {research.topics.map((t, i) => (
+        <section class={colors[i % colors.length]}><h2>{t.title}</h2><p>{t.text}</p><small>{t.state}</small></section>
+      ))}
+    </div>
+    <section class="more">
+      <h2 style="font-size:30px;margin-bottom:22px">Work so far</h2>
+      <div class="cards">{projects.map((project) => <ProjectCard project={project} heading="h3" />)}</div>
+    </section>
+  </div>
+</Base>
+<style>
+  .topics { background: var(--panel); border: 14px solid var(--frame); padding: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .topics section { background: var(--metal-h); color: var(--ink); padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+  .topics h2 { font-size: 28px; font-weight: 700; }
+  .topics p { background: var(--pale); padding: 14px 16px; margin: 0; flex: 1; }
+  .topics small { font-size: 16px; font-weight: 600; background: var(--ink); color: #fff; padding: 6px 12px; align-self: start; }
+  @media (max-width: 700px) { .topics { grid-template-columns: 1fr; border-width: 10px; padding: 10px; } .topics section { padding: 16px; } }
+</style>

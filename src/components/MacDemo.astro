@@ -1,0 +1,90 @@
+---
+// A small working model of the MAC unit: each clock multiplies one pair and adds it to a 40-bit total.
+const inputs = [12, -7, 30, 5], weights = [3, 9, 4, -6];
+---
+<mac-demo>
+  <div class="text">
+    <h2>Try the MAC unit</h2>
+    <p>A neural network is mostly this one step, repeated. Multiply an input by a weight, add it to the total, move on. Change the numbers if you like, then press Clock.</p>
+    <div class="controls">
+      <button class="button" type="button" data-clock>Clock</button>
+      <button class="button plain" type="button" data-clear>Clear</button>
+    </div>
+  </div>
+  <div class="unit">
+    <table>
+      <thead><tr><td></td>{inputs.map((_, i) => <th scope="col">{i + 1}</th>)}</tr></thead>
+      <tbody>
+        <tr><th scope="row">Input</th>{inputs.map((v, i) => <td><input type="number" min="-32768" max="32767" step="1" value={v} data-a aria-label={`Input ${i + 1}`} /></td>)}</tr>
+        <tr><th scope="row">Weight</th>{weights.map((v, i) => <td><input type="number" min="-32768" max="32767" step="1" value={v} data-b aria-label={`Weight ${i + 1}`} /></td>)}</tr>
+      </tbody>
+    </table>
+    <p class="step" aria-live="polite" data-step>The total starts at 0.</p>
+    <p class="total"><span>Total</span> <output data-total>0</output></p>
+    <div class="bits" aria-hidden="true">{Array.from({ length: 40 }, () => <i></i>)}</div>
+    <p class="note">The 40 bits of the accumulator, highest first. Pink is a 1.</p>
+  </div>
+</mac-demo>
+
+<style>
+  mac-demo { display: grid; grid-template-columns: 2fr 3fr; gap: 32px 56px; align-items: center; }
+  h2 { font-size: clamp(28px, 3.6vw, 40px); margin-bottom: 14px; }
+  .controls { display: flex; gap: 12px; margin-top: 22px; }
+  .plain { background: transparent; color: var(--text); box-shadow: inset 0 0 0 2px var(--text); }
+  .unit { background: var(--panel); border: 14px solid var(--frame); padding: 24px; min-width: 0; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  thead { display: none; }
+  th { text-align: left; font-weight: 500; color: var(--soft); width: 74px; }
+  td { padding: 5px 0 5px 8px; }
+  input { width: 100%; font: 600 18px/1.2 var(--display); color: var(--ink); background: #e3dbff; border: 0; border-radius: 0; padding: 11px 8px; text-align: center; appearance: textfield; -moz-appearance: textfield; }
+  input::-webkit-inner-spin-button { display: none; }
+  input[data-b] { background: #c8f1ec; }
+  input.on { background: var(--yellow); }
+  .step { margin: 18px 0 4px; min-height: 1.6em; }
+  .total { margin: 0 0 14px; } .total span { color: var(--soft); }
+  output { font: 700 34px/1.2 var(--display); margin-left: 8px; }
+  .bits { display: grid; grid-template-columns: repeat(40, 1fr); gap: 2px; }
+  .bits i { height: 26px; background: #6a3b79; transition: background .2s; } .bits i.one { background: var(--pink); }
+  .note { margin-top: 10px; color: var(--soft); font-size: 16px; }
+  @media (max-width: 860px) { mac-demo { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .unit { padding: 14px; border-width: 10px; } .bits { grid-template-columns: repeat(20, 1fr); } th { width: 60px; font-size: 16px; } td { padding-left: 5px; } input { padding-inline: 2px; font-size: 16px; } }
+</style>
+
+<script>
+  class MacDemo extends HTMLElement {
+    connectedCallback() {
+      const all = (s: string) => [...this.querySelectorAll<HTMLInputElement>(s)];
+      const a = all('[data-a]'), b = all('[data-b]'), bits = all('.bits i');
+      const step = this.querySelector('[data-step]')!, out = this.querySelector('[data-total]')!;
+      const clock = this.querySelector<HTMLButtonElement>('[data-clock]')!;
+      const num = (v: number) => String(v).replace('-', '\u2212');
+      let i = 0, total = 0;
+      // Keep the inputs inside what 16 signed bits can hold.
+      const read = (el: HTMLInputElement) => {
+        const v = Math.max(-32768, Math.min(32767, Math.trunc(Number(el.value) || 0)));
+        el.value = String(v);
+        return v;
+      };
+      const draw = () => {
+        out.textContent = num(total);
+        const raw = BigInt.asUintN(40, BigInt(total)).toString(2).padStart(40, '0');
+        bits.forEach((el, k) => el.classList.toggle('one', raw[k] === '1'));
+      };
+      const mark = (n: number) => [a, b].forEach((r) => r.forEach((el, k) => el.classList.toggle('on', k === n)));
+      const clear = (message: string) => { i = 0; total = 0; mark(-1); draw(); clock.textContent = 'Clock'; step.textContent = message; };
+      clock.addEventListener('click', () => {
+        if (i === a.length) return clear('Cleared. The total is back to 0.');
+        const x = read(a[i]), y = read(b[i]);
+        total += x * y;
+        mark(i);
+        i += 1;
+        draw();
+        step.textContent = `${num(x)} × ${num(y)} = ${num(x * y)}, added to the total.` + (i === a.length ? ' Done.' : '');
+        if (i === a.length) clock.textContent = 'Start again';
+      });
+      this.querySelector('[data-clear]')!.addEventListener('click', () => clear('The total starts at 0.'));
+      [...a, ...b].forEach((el) => el.addEventListener('change', () => { read(el); if (i) clear('Numbers changed, so the total starts at 0 again.'); }));
+    }
+  }
+  customElements.define('mac-demo', MacDemo);
+</script>

@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { getProjects } from '../../lib';
+const projects = await getProjects();
+---
+<Base title="Projects" description="Chips, circuits, sensors and robots by Ilias Ahmad.">
+  <PageHead title="Projects" color="yellow" text="From chip layouts to things you can hold. Most were built together with classmates." />
+  <div class="wrap body"><div class="cards">{projects.map((project) => <ProjectCard project={project} />)}</div></div>
+</Base>

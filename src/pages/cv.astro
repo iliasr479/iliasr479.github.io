@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import EntryList from '../components/EntryList.astro';
+import PublicationList from '../components/PublicationList.astro';
+import profile from '../data/profile.json';
+import cv from '../data/cv.json';
+import teaching from '../data/teaching.json';
+import leadership from '../data/leadership.json';
+const short = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '');
+---
+<Base title="CV" description={`Curriculum vitae of ${profile.name}.`}>
+  <PageHead title={`${profile.name}, CV`} color="violet" />
+  <div class="wrap body">
+    <p class="no-print" style="margin-bottom:44px"><a class="button" href="/ilias-ahmad-cv.pdf">Download as PDF</a></p>
+    <p class="print-only">{profile.affiliation}, {profile.location}<br />{[profile.email, 'iliasr479.github.io', short(profile.linkedin), short(profile.github), short(profile.orcid)].join(' | ')}</p>
+    <section class="stack"><h2>Education</h2><EntryList items={cv.education} heading="h3" /></section>
+    <section class="stack"><h2>Research and training</h2><EntryList items={cv.experience} heading="h3" /></section>
+    <section class="stack"><h2>Publications</h2><PublicationList heading="h3" underReview={false} /><PublicationList heading="h3" underReview={true} /></section>
+    <section class="stack"><h2>Teaching and writing</h2><EntryList items={teaching.items} heading="h3" /></section>
+    <section class="stack compact"><h2>Skills</h2><EntryList items={cv.skills} heading="h3" /></section>
+    <section class="stack compact"><h2>Awards</h2><EntryList items={cv.awards} heading="h3" /></section>
+    <section class="stack compact"><h2>Leadership</h2><EntryList items={leadership.items} heading="h3" /></section>
+  </div>
+</Base>
