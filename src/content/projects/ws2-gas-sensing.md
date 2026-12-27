@@ -7,9 +7,6 @@ color: teal
 context: Undergraduate thesis at BUET, defended June 2026
 team: Ilias Ahmad, M. Al Hadi Nafis, A. Abtahi, supervised by Prof. Mohammad Jahangir Alam
 role: First author of the paper that came from it, now under review.
-image: /uploads/ws2-sheet.webp
-imageAlt: Atomic model of a single layer of tungsten disulfide, seen from above and from the side
-imageCaption: The plain WS₂ sheet the study starts from, seen from above and from the side. Yellow is sulfur, blue is tungsten.
 numbers:
   - { label: Material, value: "WS₂, one layer" }
   - { label: Dopant, value: Iridium }

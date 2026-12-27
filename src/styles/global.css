@@ -63,7 +63,8 @@ a { color: var(--yellow); text-underline-offset: 3px; } a:hover { color: #fff; }
 .band { background: var(--c); color: var(--ink); padding-block: 60px; }
 .band a:not(.button) { color: var(--ink); font-weight: 600; } .band a:not(.button):hover { color: var(--ink); text-decoration-thickness: 3px; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 56px; align-items: center; }
-.split h2 { font-size: clamp(28px, 3.6vw, 40px); margin-bottom: 14px; }
+.about-project { max-width: 74ch; }
+.split h2, .about-project h2 { font-size: clamp(28px, 3.6vw, 40px); margin-bottom: 14px; }
 .shot { background: var(--pale); padding: 12px; } .shot img { width: 100%; max-height: 520px; object-fit: contain; }
 .facts { margin: 22px 0; display: flex; flex-wrap: wrap; gap: 16px 36px; }
 .facts dd { margin: 0; font: 700 clamp(22px, 2.6vw, 30px)/1.2 var(--display); }

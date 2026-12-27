@@ -55,14 +55,14 @@ const tiles = [
     return (
       <>
         <section class={`band ${p.color}`} id={i ? undefined : 'projects'}>
-          <div class="wrap split">
+          <div class:list={['wrap', { split: p.image }]}>
             {p.image && (
               <div class="shot">
                 <img src={p.image} alt={p.imageAlt ?? ''} loading="lazy" />
                 {p.imageCaption && <p class="cap">{p.imageCaption}</p>}
               </div>
             )}
-            <div>
+            <div class="about-project">
               <h2>{p.title}</h2>
               <p>{p.summary}</p>
               {p.numbers.length > 0 && <dl class="facts">{p.numbers.map((n) => <div><dt>{n.label}</dt><dd>{n.value}</dd></div>)}</dl>}
