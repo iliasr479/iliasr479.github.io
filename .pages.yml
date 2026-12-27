@@ -114,6 +114,12 @@ content:
       - { name: linkedin, label: LinkedIn, type: string }
       - { name: orcid, label: ORCID, type: string }
       - { name: photo, label: Portrait, type: image }
+      - name: cvPdf
+        label: CV (PDF)
+        type: file
+        description: "This PDF is public."
+        options:
+          categories: [document]
       - { name: about, label: About me text, type: text, required: true }
 
   - name: research
@@ -165,34 +171,3 @@ content:
           - { name: place, label: Where, type: string, required: true }
           - { name: dates, label: Dates, type: string, required: true }
           - { name: text, label: What you did, type: text }
-
-  - name: cv
-    label: CV details
-    type: file
-    path: src/data/cv.json
-    format: json
-    fields:
-      - name: education
-        label: Education
-        type: object
-        list: true
-        fields: &entry
-          - { name: title, label: Title, type: string, required: true }
-          - { name: place, label: Where, type: string }
-          - { name: dates, label: Dates, type: string }
-          - { name: text, label: Details, type: text }
-      - { name: experience, label: Research and training, type: object, list: true, fields: *entry }
-      - name: awards
-        label: Awards
-        type: object
-        list: true
-        fields:
-          - { name: title, label: Award, type: string, required: true }
-          - { name: dates, label: Year, type: string }
-      - name: skills
-        label: Skills
-        type: object
-        list: true
-        fields:
-          - { name: title, label: Group, type: string, required: true }
-          - { name: text, label: Skills, type: text, required: true }

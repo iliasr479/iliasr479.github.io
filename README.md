@@ -10,7 +10,7 @@ Live at https://iliasr479.github.io
 4. Press "Add an entry", or open one that is already there. Fill in the form and save.
 5. Wait about two minutes, then refresh the website.
 
-The CV page and its PDF update themselves from the same forms.
+To change your CV, open "Your details" and choose a new PDF under "CV (PDF)". The CV page and the download button both use it.
 
 ## Good to know
 
@@ -22,4 +22,4 @@ The CV page and its PDF update themselves from the same forms.
 
 ## For a developer
 
-Astro static site. `npm ci`, then `npm run dev` to work on it, or `npm run build` to build into `dist/`. Needs Node 22.23.4 or newer.
+Astro static site. `npm ci`, then `npm run dev` to work on it, or `npm run build` to build into `dist/`. Needs Node 22.23.4 or newer. `src/data/cv.json` belonged to an earlier CV page and is not used now.

@@ -1,25 +1,47 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import EntryList from '../components/EntryList.astro';
-import PublicationList from '../components/PublicationList.astro';
 import profile from '../data/profile.json';
-import cv from '../data/cv.json';
-import teaching from '../data/teaching.json';
-import leadership from '../data/leadership.json';
-const short = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '');
+const pdf = '/ilias-ahmad-cv.pdf';
 ---
 <Base title="CV" description={`Curriculum vitae of ${profile.name}.`}>
   <PageHead title={`${profile.name}, CV`} color="violet" />
   <div class="wrap body">
-    <p class="no-print" style="margin-bottom:44px"><a class="button" href="/ilias-ahmad-cv.pdf">Download as PDF</a></p>
-    <p class="print-only">{profile.affiliation}, {profile.location}<br />{[profile.email, 'iliasr479.github.io', short(profile.linkedin), short(profile.github), short(profile.orcid)].join(' | ')}</p>
-    <section class="stack"><h2>Education</h2><EntryList items={cv.education} heading="h3" /></section>
-    <section class="stack"><h2>Research and training</h2><EntryList items={cv.experience} heading="h3" /></section>
-    <section class="stack"><h2>Publications</h2><PublicationList heading="h3" underReview={false} /><PublicationList heading="h3" underReview={true} /></section>
-    <section class="stack"><h2>Teaching and writing</h2><EntryList items={teaching.items} heading="h3" /></section>
-    <section class="stack compact"><h2>Skills</h2><EntryList items={cv.skills} heading="h3" /></section>
-    <section class="stack compact"><h2>Awards</h2><EntryList items={cv.awards} heading="h3" /></section>
-    <section class="stack compact"><h2>Leadership</h2><EntryList items={leadership.items} heading="h3" /></section>
+    <p><a class="button" href={pdf}>Download as PDF</a></p>
+    <div id="sheets" data-pdf={pdf} role="img" aria-label="The pages of the CV, as in the PDF above"></div>
+    <p id="fallback" hidden>The CV could not be shown here. Please use the PDF above.</p>
   </div>
 </Base>
+
+<style>
+  #sheets { margin-top: 28px; max-width: 900px; background: var(--frame); padding: 14px; display: grid; gap: 14px; min-height: 60vh; }
+  #sheets :global(canvas) { display: block; width: 100%; height: auto; background: #fff; }
+  @media (max-width: 560px) { #sheets { padding: 6px; gap: 6px; margin-inline: -8px; } }
+</style>
+
+<script>
+  import * as pdfjs from 'pdfjs-dist';
+  import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+  pdfjs.GlobalWorkerOptions.workerSrc = worker;
+
+  const box = document.querySelector<HTMLElement>('#sheets')!;
+  try {
+    const doc = await pdfjs.getDocument({ url: new URL(box.dataset.pdf!, location.href).href }).promise;
+    // Draw larger than shown, so the small print stays sharp when someone zooms in.
+    const width = Math.min(2000, Math.max(1400, box.clientWidth * devicePixelRatio));
+    for (let n = 1; n <= doc.numPages; n++) {
+      const page = await doc.getPage(n);
+      const viewport = page.getViewport({ scale: width / page.getViewport({ scale: 1 }).width });
+      const canvas = document.createElement('canvas');
+      canvas.width = viewport.width;
+      canvas.height = viewport.height;
+      await page.render({ canvas, viewport }).promise;
+      box.append(canvas);
+    }
+    box.style.minHeight = '0';
+  } catch (error) {
+    console.error(error);
+    box.hidden = true;
+    document.querySelector<HTMLElement>('#fallback')!.hidden = false;
+  }
+</script>
