@@ -11,7 +11,8 @@ numbers:
   - { label: Material, value: "WS₂, one layer" }
   - { label: Dopant, value: Iridium }
   - { label: Gases, value: "CO, NO₂, SO₂" }
-links: []
+links:
+  - { label: See the overview on GitHub, url: "https://github.com/iliasr479/WS2-Gas-Sensing-Thesis" }
 gallery: []
 ---
 Tungsten disulfide can be made as a sheet one layer thick. Almost all of it is surface, so a gas molecule landing on it can change how it carries current. That makes it interesting for gas sensors.
