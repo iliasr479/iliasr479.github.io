@@ -1,0 +1,82 @@
+---
+// The real OpenROAD pictures of the 130 nm MAC chip, one per step of the flow.
+// Every picture is cropped to the same frame, so stepping through them looks like the chip filling up.
+const stages = [
+  { id: '1-floorplan', name: 'Floorplan', text: 'The pad ring, the power grid and an empty core. Nothing computes yet.', zoom: true },
+  { id: '2-placement', name: 'Placement', text: 'The logic cells find their places. The pale cloud right of center is the MAC unit.', zoom: true },
+  { id: '3-clock', name: 'Clock', text: 'A tree of wires, in red and orange, carries the clock to every register. The pad ring is hidden in this view.', zoom: false },
+  { id: '4-routing', name: 'Routing', text: 'Metal wires join the cells to each other and out to the pads.', zoom: true },
+  { id: '5-layout', name: 'Layout', text: 'All layers together in the final layout file.', zoom: true },
+];
+const src = (id: string, large = false) => `/uploads/chip-${id}${large ? '-large' : ''}.webp`;
+const { title } = Astro.props;
+---
+<chip-stages>
+  {title && <p class="title">{title}</p>}
+  <div class="view" data-view>
+    {stages.map((s, i) => (
+      <img src={src(s.id)} width="900" height="900" class:list={[{ on: i === 0 }]} data-large={s.zoom ? src(s.id, true) : undefined}
+        alt={`The MAC chip after ${s.name.toLowerCase()}`} aria-hidden={i ? 'true' : undefined} loading={i ? 'lazy' : 'eager'} />
+    ))}
+    <div class="lens" data-lens aria-hidden="true"></div>
+  </div>
+  <div class="steps" role="group" aria-label="Steps of making the chip">
+    {stages.map((s, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-text={s.text}>{s.name}</button>)}
+  </div>
+  <p class="say" aria-live="polite" data-say>{stages[0].text}</p>
+</chip-stages>
+
+<style>
+  chip-stages { display: block; background: var(--ink); color: var(--text); padding: 12px; }
+  .title { font: 600 20px/1.2 var(--display); margin: 2px 4px 12px; }
+  .view { position: relative; aspect-ratio: 1; overflow: hidden; background: #000; }
+  .view img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .6s; }
+  .view img.on { opacity: 1; }
+  .lens { position: absolute; width: 210px; height: 210px; border: 4px solid var(--yellow); background-repeat: no-repeat; background-color: #000; pointer-events: none; display: none; transform: translate(-50%, -50%); }
+  .steps { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; }
+  .steps button { flex: 1 1 auto; white-space: nowrap; font: 600 15px/1.2 Inter, Arial, sans-serif; min-height: 46px; padding: 8px 2px; border: 0; background: var(--frame); color: var(--text); cursor: pointer; }
+  .steps button:hover { background: #6a3b79; } .steps button[aria-pressed='true'] { background: var(--yellow); color: var(--ink); }
+  .say { margin: 12px 4px 4px; min-height: 3.2em; }
+  @media (max-width: 560px) { .steps button { padding-inline: 10px; } }
+</style>
+
+<script>
+  class ChipStages extends HTMLElement {
+    connectedCallback() {
+      const images = [...this.querySelectorAll<HTMLImageElement>('img')], buttons = [...this.querySelectorAll('button')];
+      const say = this.querySelector('[data-say]')!, view = this.querySelector<HTMLElement>('[data-view]')!, lens = this.querySelector<HTMLElement>('[data-lens]')!;
+      let now = 0, timer = 0;
+      const show = (n: number) => {
+        now = n;
+        images.forEach((el, k) => { el.classList.toggle('on', k === n); if (k === n) el.removeAttribute('aria-hidden'); else el.setAttribute('aria-hidden', 'true'); });
+        buttons.forEach((el, k) => el.setAttribute('aria-pressed', String(k === n)));
+        say.textContent = buttons[n].dataset.text!;
+        lens.style.display = 'none';
+      };
+      const stop = () => { clearInterval(timer); timer = 0; seen.disconnect(); };
+      // Plays through once when it scrolls into view, and stops for good as soon as the visitor takes over.
+      const seen = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        seen.disconnect();
+        images.forEach((el) => { el.loading = 'eager'; });
+        timer = window.setInterval(() => { if (now < images.length - 1) show(now + 1); else stop(); }, 2400);
+      }, { threshold: 0.6 });
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) seen.observe(view);
+      buttons.forEach((el, k) => el.addEventListener('click', () => { stop(); show(k); }));
+
+      // Mouse only: a magnifier over the full-size picture.
+      view.addEventListener('pointermove', (e) => {
+        const large = images[now].dataset.large;
+        if (e.pointerType !== 'mouse' || !large) return;
+        stop();
+        const box = view.getBoundingClientRect(), x = e.clientX - box.left, y = e.clientY - box.top, size = 1600, half = 101;
+        Object.assign(lens.style, {
+          display: 'block', left: `${x}px`, top: `${y}px`, backgroundImage: `url(${large})`, backgroundSize: `${size}px`,
+          backgroundPosition: `${half - (x / box.width) * size}px ${half - (y / box.height) * size}px`,
+        });
+      });
+      view.addEventListener('pointerleave', () => { lens.style.display = 'none'; });
+    }
+  }
+  customElements.define('chip-stages', ChipStages);
+</script>

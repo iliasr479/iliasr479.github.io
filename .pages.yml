@@ -1,7 +1,7 @@
 media:
   input: public/uploads
   output: /uploads
-  categories: [image, document]
+  categories: [image, document, video]
 
 content:
   - name: news
@@ -73,6 +73,8 @@ content:
       - { name: image, label: Main picture, type: image }
       - { name: imageAlt, label: What the picture shows, type: string, description: Read aloud to people who cannot see the picture. }
       - { name: imageCaption, label: Caption under the main picture, type: string }
+      - { name: video, label: Video, type: file, description: Optional. A short .mp4 under 10 MB., options: { categories: [video] } }
+      - { name: videoCaption, label: Caption under the video, type: string }
       - name: numbers
         label: Key numbers
         type: object
@@ -113,7 +115,8 @@ content:
       - { name: github, label: GitHub, type: string }
       - { name: linkedin, label: LinkedIn, type: string }
       - { name: orcid, label: ORCID, type: string }
-      - { name: photo, label: Portrait, type: image }
+      - { name: photo, label: Portrait, type: image, description: Shown on the About me page. }
+      - { name: photoAlt, label: What the portrait shows, type: string, description: Read aloud to people who cannot see the picture. }
       - name: cvPdf
         label: CV (PDF)
         type: file
@@ -121,6 +124,25 @@ content:
         options:
           categories: [document]
       - { name: about, label: About me text, type: text, required: true }
+      - { name: outside, label: Outside the lab, type: text }
+
+  - name: travel
+    label: Places travelled
+    type: file
+    path: src/data/travel.json
+    format: json
+    fields:
+      - { name: intro, label: Line above the map, type: string, required: true }
+      - name: places
+        label: Places
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Place, type: string, required: true }
+          - { name: area, label: District, type: string }
+          - { name: text, label: One sentence about it, type: text }
+          - { name: lat, label: Latitude, type: number, description: "Optional. Right-click the place in Google Maps: the first number. Without it the place is listed but not on the map." }
+          - { name: lon, label: Longitude, type: number, description: The second number. }
 
   - name: research
     label: Research page

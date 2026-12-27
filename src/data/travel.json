@@ -1,0 +1,47 @@
+{
+  "intro": "Some of the places in Bangladesh I have been to so far.",
+  "places": [
+    {
+      "name": "Sajek Valley",
+      "area": "Rangamati",
+      "text": "A ridge of hills in the far east of the country, close to the Indian border.",
+      "lat": 23.382,
+      "lon": 92.294
+    },
+    {
+      "name": "Lalbagh Fort",
+      "area": "Dhaka",
+      "text": "A 17th-century Mughal fort in the old city that was never finished.",
+      "lat": 23.719,
+      "lon": 90.388
+    },
+    {
+      "name": "Paharpur",
+      "area": "Naogaon",
+      "text": "The ruins of an 8th-century Buddhist monastery, now a UNESCO World Heritage Site.",
+      "lat": 25.031,
+      "lon": 88.977
+    },
+    {
+      "name": "Hasaigari Bil",
+      "area": "Naogaon",
+      "text": "Open water and wind, best seen from a boat.",
+      "lat": 24.75,
+      "lon": 88.87
+    },
+    {
+      "name": "Jahangirnagar University lake",
+      "area": "Savar",
+      "text": "A quiet, tree-lined lake full of water lilies.",
+      "lat": 23.882,
+      "lon": 90.267
+    },
+    {
+      "name": "Gazipur",
+      "area": "Gazipur",
+      "text": "A green weekend escape just north of Dhaka.",
+      "lat": 24.0,
+      "lon": 90.42
+    }
+  ]
+}

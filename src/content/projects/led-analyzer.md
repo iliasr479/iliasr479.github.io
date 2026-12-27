@@ -11,7 +11,9 @@ imageAlt: A lit blue LED facing sensors on a breadboard, wired to an Arduino
 numbers: []
 links:
   - { label: See the code, url: "https://github.com/iliasr479/OPTICAL-quality-analysis-AND-CLASSIFICATION-OF-LEDS" }
-gallery: []
+gallery:
+  - { image: /uploads/led-dark-box.webp, caption: The sensors inside the dark box that keeps room light out }
+  - { image: /uploads/led-bench.webp, caption: The whole tester with its lid off }
 ---
 Two LEDs can look the same and still differ in quality. We found no ready dataset for this problem, so we built the instrument and measured the LEDs ourselves.
 

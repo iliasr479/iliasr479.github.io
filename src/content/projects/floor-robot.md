@@ -6,9 +6,11 @@ year: "2025"
 color: violet
 context: Paper at IEEE RAAICON 2025
 team: Mohammad Al Hosan Kanon, Ilias Ahmad, D. A. Saha, M. Al Amin, N. Tasnim, P. Mobarak
-image: /uploads/floor-robot.webp
+image: /uploads/floor-robot-top.webp
 imageAlt: Top view of the four-wheeled robot with two spinning mop heads at the front
 numbers: []
+video: /uploads/floor-robot-run.mp4
+videoCaption: The robot finding its way around a box by itself
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/RAAICON69033.2025.11502377" }
   - { label: See the code, url: "https://github.com/iliasr479/Mop-Bot-An-Autonomous-Floor-Cleaner" }

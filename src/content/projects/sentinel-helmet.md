@@ -7,13 +7,15 @@ color: orange
 context: Paper at IEEE QPAIN 2026
 team: Ilias Ahmad, Sheikh Tariful Islam
 role: I built the radio link between the helmet and the bike.
-image: /uploads/sentinel-helmet.webp
-imageAlt: Orange motorcycle helmet with an Arduino, sensors and wiring mounted on it
+image: /uploads/helmet-red.webp
+imageAlt: Red full-face motorcycle helmet on a lab table with its electronics taped to the back
 numbers: []
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/QPAIN69676.2026.11545890" }
   - { label: See the code, url: "https://github.com/iliasr479/Enhanced-Smart-Helmet-for-Rider-Safety-and-Accident-Alerts" }
-gallery: []
+gallery:
+  - { image: /uploads/helmet-electronics.webp, caption: The helmet unit before it was covered }
+  - { image: /uploads/helmet-bike-unit.webp, caption: The bike unit that listens to the helmet and controls the motor }
 ---
 A helmet only protects a rider who wears it. SentinelHelmet is two units that talk by radio: one in the helmet, one on the bike.
 

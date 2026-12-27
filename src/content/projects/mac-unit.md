@@ -7,17 +7,18 @@ color: pink
 context: Paper presented at ICECE 2026
 team: Mohammad Al Hosan Kanon, Ilias Ahmad, Sheikh Tariful Islam, Nafis Sadik, Sohan Ahmed Rifat, Md. Alamgir Islam, Archishman Sarkar
 role: I wrote most of the RTL, ran the output-delay sweep, reran the 8-bit and 32-bit sweeps in both flows for the reviewers, and gave the talk.
-image: /uploads/mac-openroad-chip.webp
-imageAlt: Chip layout of the MAC unit from the OpenROAD flow, with a ring of pads around the core
-imageCaption: The 130 nm version from the open-source flow, with its pad ring
+image: /uploads/mac-cadence-layout.webp
+imageAlt: Dense routed layout of the MAC unit, with wires of many colors filling a square core
+imageCaption: "The final layout from the commercial flow, 45 nm, 47 × 47 µm"
 numbers:
   - { label: Clock, value: 100 MHz }
   - { label: "Core density, 45 nm", value: "94.5%" }
   - { label: DRC errors, value: "0" }
 links:
+  - { label: See the code, url: "https://github.com/iliasr479/RTL-to-GDSII-MAC-FIFO-Accelerator" }
   - { label: Open the dataset, url: "https://doi.org/10.17632/9h996rshsm.2" }
 gallery:
-  - { image: /uploads/mac-cadence-layout.webp, caption: "Final layout from the commercial flow, 45 nm, 47 × 47 µm" }
+  - { image: /uploads/mac-openroad-chip.webp, caption: "The 130 nm version from the open-source flow, with its pad ring" }
   - { image: /uploads/mac-openroad-core.webp, caption: "The same design from the open-source flow, 130 nm, core only" }
 ---
 A multiply-accumulate unit multiplies two numbers and adds the result to a running total. AI workloads are mostly this one step, repeated billions of times, so it is a good place to learn how a chip is really made.

@@ -22,6 +22,8 @@ const projects = defineCollection({
     image: optional,
     imageAlt: optional,
     imageCaption: optional,
+    video: optional,
+    videoCaption: optional,
     numbers: list(z.object({ label: z.string(), value: z.coerce.string() })),
     links: list(link),
     gallery: list(z.object({ image: z.string(), caption: z.string() })),

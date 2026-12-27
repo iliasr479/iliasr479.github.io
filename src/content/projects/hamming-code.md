@@ -5,8 +5,11 @@ order: 10
 year: "2024"
 color: violet
 context: Course project at BUET
+image: /uploads/hamming-correction.webp
+imageAlt: The error correction panel, breadboards with red and green lights and many jumper wires
 numbers: []
 links: []
-gallery: []
+gallery:
+  - { image: /uploads/hamming-parity.webp, caption: The lights that show the received parity bits }
 ---
 A (12,8) Hamming encoder and decoder made from XOR and decoder chips. Switches flip a bit on purpose, and the circuit finds and corrects any single wrong bit in real time.
