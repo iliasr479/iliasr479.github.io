@@ -242,6 +242,40 @@ content:
           - { name: dates, label: Dates, type: string, required: true }
           - { name: text, label: What you did, type: text }
           - { name: url, label: Website, type: string }
+      - name: lectures
+        label: Lecture videos, in groups
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Group title, type: string, required: true }
+          - { name: place, label: Where, type: string }
+          - { name: dates, label: Dates, type: string }
+          - { name: text, label: One sentence about it, type: text }
+          - { name: url, label: Playlist or channel link, type: string }
+          - name: videos
+            label: Videos
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string, required: true }
+              - { name: url, label: YouTube link, type: string, required: true }
+
+  - name: creative
+    label: Creative work
+    type: file
+    path: src/data/creative.json
+    format: json
+    fields:
+      - { name: intro, label: Introduction, type: text }
+      - name: videos
+        label: Videos
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: dates, label: Date and length, type: string }
+          - { name: text, label: One sentence about it, type: text }
+          - { name: url, label: YouTube link, type: string, required: true }
 
   - name: leadership
     label: Leadership

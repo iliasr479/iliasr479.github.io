@@ -24,9 +24,229 @@
     {
       "role": "Video-editing workshop",
       "place": "BUET Journalist Society",
-      "dates": "",
-      "text": "A four-hour hands-on session for about 15 students.",
-      "url": ""
+      "dates": "Nov 2024",
+      "text": "A four-hour hands-on session for about 15 students. The link opens the recording.",
+      "url": "https://youtu.be/4WxxCzIIyDU"
+    }
+  ],
+  "lectures": [
+    {
+      "title": "Physics for university admission",
+      "place": "Academic & Admission Pathshala",
+      "dates": "2024 course",
+      "text": "The full playlist of live classes for HSC students preparing for university admission.",
+      "url": "https://www.youtube.com/playlist?list=PLJiYKz1_vG1hZE2H4LMWpCJV5b67VptUZ",
+      "videos": [
+        {
+          "title": "Vectors",
+          "url": "https://youtu.be/wdh4zVwC6qg"
+        },
+        {
+          "title": "Newtonian mechanics",
+          "url": "https://youtu.be/uXm_4x5aUn8"
+        },
+        {
+          "title": "Work, energy and power",
+          "url": "https://youtu.be/4nJZYvhIqFs"
+        },
+        {
+          "title": "Gravitation",
+          "url": "https://youtu.be/WOX1MGFLZ_g"
+        },
+        {
+          "title": "Static electricity",
+          "url": "https://youtu.be/etM3PqA8gyk"
+        },
+        {
+          "title": "Current electricity",
+          "url": "https://youtu.be/kQESHiWTJeE"
+        },
+        {
+          "title": "Structural properties of matter and periodic motion",
+          "url": "https://youtu.be/2V0mmeswcv4"
+        },
+        {
+          "title": "Physical world and measurement",
+          "url": "https://youtu.be/_JFIiu48Cv0"
+        },
+        {
+          "title": "Atomic models and nuclear physics",
+          "url": "https://youtu.be/mhxx7FAw9F0"
+        },
+        {
+          "title": "Physical optics",
+          "url": "https://youtu.be/vOI2XK8Z3sI"
+        },
+        {
+          "title": "Thermodynamics",
+          "url": "https://youtu.be/QOJSm85Y9ps"
+        }
+      ]
+    },
+    {
+      "title": "Physics for the HSC exam",
+      "place": "Academic & Admission Pathshala",
+      "dates": "2024 course",
+      "text": "",
+      "url": "",
+      "videos": [
+        {
+          "title": "Vectors, part 1",
+          "url": "https://youtu.be/YN7enfdqVvo"
+        },
+        {
+          "title": "Vectors, part 2",
+          "url": "https://youtu.be/rA1mP2F7PHE"
+        },
+        {
+          "title": "Ideal gas and kinetic theory, part 1",
+          "url": "https://youtu.be/jjAANq1Ey6M"
+        },
+        {
+          "title": "Ideal gas and kinetic theory, part 2",
+          "url": "https://youtu.be/5bbzQ4XFQeI"
+        }
+      ]
+    },
+    {
+      "title": "Physics and mathematics for engineering admission",
+      "place": "Academic & Admission Pathshala",
+      "dates": "2023 course",
+      "text": "",
+      "url": "",
+      "videos": [
+        {
+          "title": "Work, energy, power and gravitation",
+          "url": "https://youtu.be/jk5GSCg1Bks"
+        },
+        {
+          "title": "Static electricity",
+          "url": "https://youtu.be/tDt0zviUwKY"
+        },
+        {
+          "title": "Structural properties of matter and periodic motion",
+          "url": "https://youtu.be/h5CywnUnaD8"
+        },
+        {
+          "title": "Thermodynamics",
+          "url": "https://youtu.be/KQIRsqr5fMA"
+        },
+        {
+          "title": "Circles",
+          "url": "https://youtu.be/q0umlNRP3bM"
+        },
+        {
+          "title": "Conic sections",
+          "url": "https://youtu.be/35kTs60bkAo"
+        }
+      ]
+    },
+    {
+      "title": "Higher mathematics for the HSC exam",
+      "place": "Academic & Admission Pathshala",
+      "dates": "2023 course",
+      "text": "",
+      "url": "",
+      "videos": [
+        {
+          "title": "Higher mathematics, first and second papers",
+          "url": "https://youtu.be/qG7_5nHmWh0"
+        }
+      ]
+    },
+    {
+      "title": "Study tricks and exam preparation",
+      "place": "My YouTube channel",
+      "dates": "2022 – 2024",
+      "text": "",
+      "url": "https://youtube.com/@ilias_buet",
+      "videos": [
+        {
+          "title": "Remembering integration formulas",
+          "url": "https://youtu.be/M9QRZcqbCKI"
+        },
+        {
+          "title": "Finding hybridization in chemistry",
+          "url": "https://youtu.be/kB7wMYro-xw"
+        },
+        {
+          "title": "Oxidation and reduction reactions",
+          "url": "https://youtu.be/aUfZjaNnOx4"
+        },
+        {
+          "title": "Calculating without a calculator, part 1",
+          "url": "https://youtu.be/dwzw5IcQC_w"
+        },
+        {
+          "title": "Calculating without a calculator, part 2",
+          "url": "https://youtu.be/CRhOwSMXuEY"
+        },
+        {
+          "title": "BUET preliminary exam strategy",
+          "url": "https://youtu.be/9gkJznYspzI"
+        },
+        {
+          "title": "Dhaka University exam, multiple choice",
+          "url": "https://youtu.be/OOmJ5IplvtQ"
+        },
+        {
+          "title": "Dhaka University exam, written part",
+          "url": "https://youtu.be/j1Dgd68kBEM"
+        },
+        {
+          "title": "Five tips for multiple-choice exams",
+          "url": "https://youtu.be/Fnrxo3s4Wm4"
+        }
+      ]
+    },
+    {
+      "title": "Electrical machines lab",
+      "place": "My YouTube channel",
+      "dates": "2023",
+      "text": "Circuit connections for the experiments in EEE 206, the Energy Conversion Laboratory at BUET.",
+      "url": "https://www.youtube.com/playlist?list=PLJ6OlNcS-cHb8aLwur7tJAgvL9QtqPZJ1",
+      "videos": [
+        {
+          "title": "Introduction to the lab",
+          "url": "https://youtu.be/FJt7Ap9rncc"
+        },
+        {
+          "title": "Lab instruments",
+          "url": "https://youtu.be/VCwh6FADV88"
+        },
+        {
+          "title": "Transformer",
+          "url": "https://youtu.be/Xq08MRvOehU"
+        },
+        {
+          "title": "Transformers in parallel",
+          "url": "https://youtu.be/yvu3oJZfvj8"
+        },
+        {
+          "title": "Wound-rotor induction motor",
+          "url": "https://youtu.be/ctSjJUFxpa8"
+        },
+        {
+          "title": "Capacitor-start motor",
+          "url": "https://youtu.be/WMww76iqvfE"
+        },
+        {
+          "title": "Synchronous generator",
+          "url": "https://youtu.be/Zr3dJVejIew"
+        },
+        {
+          "title": "Synchronous motor",
+          "url": "https://youtu.be/D404wp385Kc"
+        },
+        {
+          "title": "DC shunt motor",
+          "url": "https://youtu.be/-znxGUOSvnQ"
+        },
+        {
+          "title": "DC compound motor",
+          "url": "https://youtu.be/e3QMxQTNm4M"
+        }
+      ]
     }
   ]
 }

@@ -6,5 +6,28 @@ import data from '../data/teaching.json';
 ---
 <Base title="Teaching" description="Teaching work by Ilias Ahmad.">
   <PageHead title="Teaching" color="violet" />
-  <div class="wrap body"><EntryList items={data.items} /></div>
+  <div class="wrap body"><EntryList items={data.items} />
+    <h2 class="videos-head">Lecture videos</h2>
+    <p>All of these are in Bengali and free to watch on YouTube.</p>
+    {data.lectures.map((g) => (
+      <section class="lectures">
+        <div>
+          <h3>{g.title}</h3>
+          <p class="meta">{[g.place, g.dates].filter(Boolean).join(', ')}</p>
+          {g.text && <p>{g.text}</p>}
+          {g.url && <p><a href={g.url}>{g.url.includes('list=') ? 'Open the playlist' : 'Open the channel'}</a></p>}
+        </div>
+        <ul>{g.videos.map((v) => <li><a href={v.url}>{v.title}</a></li>)}</ul>
+      </section>
+    ))}
+  </div>
 </Base>
+<style>
+  .videos-head { margin-top: 56px; }
+  .lectures { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 16px 48px; padding: 28px 0; border-top: 1px solid #6a3b79; }
+  .videos-head + p { margin-bottom: 28px; }
+  h3 { font-size: 22px; line-height: 1.3; margin-bottom: 6px; } .meta { color: var(--soft); }
+  ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 32px; } li { break-inside: avoid; } li a { display: block; padding: 8px 0; }
+  @media (max-width: 860px) { .lectures { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { ul { columns: 1; } }
+</style>

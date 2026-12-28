@@ -1,0 +1,23 @@
+{
+  "intro": "I edited these videos for the BUET Journalist Society, and I also took an interview. They are in Bengali.",
+  "videos": [
+    {
+      "title": "Life as a BUET student",
+      "dates": "Nov 2023, 18 minutes",
+      "text": "Students at the start and at the end of their degrees talk about academic life on campus.",
+      "url": "https://youtu.be/9eWY9woeegQ"
+    },
+    {
+      "title": "How they got into BUET",
+      "dates": "Dec 2023, 52 minutes",
+      "text": "Interviews with students of the new batch about their admission journey.",
+      "url": "https://youtu.be/wd64q9aH6dU"
+    },
+    {
+      "title": "From BUET to the civil service",
+      "dates": "Feb 2024, 1 hour 20 minutes",
+      "text": "A webinar with three BUET graduates on preparing for the Bangladesh Civil Service exam.",
+      "url": "https://youtu.be/QexLqzsejEQ"
+    }
+  ]
+}

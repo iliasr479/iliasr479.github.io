@@ -9,7 +9,7 @@ import profile from '../data/profile.json';
     <div class:list={[{ columns: profile.photo }]}>
       <div class="prose">
         {profile.about.split(/\n\s*\n/).map((t) => <p>{t}</p>)}
-        {profile.outside && <><h2>Outside the lab</h2>{profile.outside.split(/\n\s*\n/).map((t) => <p>{t}</p>)}<p><a href="/travel/">See where I have travelled</a></p></>}
+        {profile.outside && <><h2>Outside the lab</h2>{profile.outside.split(/\n\s*\n/).map((t) => <p>{t}</p>)}<p><a href="/travel/">See where I have travelled</a> or <a href="/creative/">watch the videos I edited</a></p></>}
         <h2>Get in touch</h2>
         <p>{profile.lookingFor}. The best way to reach me is <a href={`mailto:${profile.email}`}>by email</a>.</p>
       </div>

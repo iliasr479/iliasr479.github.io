@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import data from '../data/creative.json';
+
+// Works for youtu.be/ID and youtube.com/watch?v=ID links.
+const picture = (url: string) => {
+  const id = url.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/)?.[1];
+  return id && `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+};
+---
+<Base title="Creative work" description="Videos edited by Ilias Ahmad.">
+  <PageHead title="Creative work" color="pink" />
+  <div class="wrap body">
+    {data.intro && <p class="lead">{data.intro}</p>}
+    <div class="cards">
+      {data.videos.map((v) => (
+        <a class="card pink" href={v.url}>
+          {picture(v.url) && <img src={picture(v.url)} alt="" loading="lazy" />}
+          <div><h2>{v.title}</h2>{v.text}<small>{v.dates && `${v.dates}. `}Watch on YouTube</small></div>
+        </a>
+      ))}
+    </div>
+    <p class="after">I also taught a <a href="/teaching/">video-editing workshop</a>.</p>
+  </div>
+</Base>
+<style>
+  .lead { max-width: 72ch; margin-bottom: 28px; } .card img { aspect-ratio: 16 / 9; }
+</style>
