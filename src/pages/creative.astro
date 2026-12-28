@@ -10,7 +10,7 @@ import data from '../data/creative.json';
   <PageHead title="Creative work" color="pink" />
   <div class="wrap body">
     {data.intro && <p class="lead">{data.intro}</p>}
-    <VideoCards videos={data.videos} heading="h2" />
+    <VideoCards videos={data.videos} heading="h2" pictures />
     <p class="after">I also taught a <a href="/teaching/">video-editing workshop</a>. More of my videos are on <a href={profile.youtube}>my YouTube channel</a>.</p>
   </div>
 </Base>

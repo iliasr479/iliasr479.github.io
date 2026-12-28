@@ -11,6 +11,7 @@ role: I built the RF link between the helmet and the bike.
 image: /uploads/helmet-red.webp
 imageAlt: Red full-face motorcycle helmet on a lab table with its electronics taped to the back
 numbers: []
+course: "EEE 416, Microprocessor and Embedded System Laboratory"
 tools: [Arduino, 433 MHz RF modules, MQ-3 alcohol sensor, MPU6050 motion sensor]
 videos:
   - { title: "The helmet in use", url: "https://youtu.be/sKNY8z3gPoA" }
