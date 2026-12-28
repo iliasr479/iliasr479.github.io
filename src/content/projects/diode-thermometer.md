@@ -10,8 +10,6 @@ course: "EEE 208, Electronic Circuits Laboratory"
 team: "Ilias Ahmad, Abdullah Al Mamun"
 tools: [PSpice, MATLAB]
 numbers: []
-videos:
-  - { title: "The project explained", url: "https://youtu.be/d01FD6pjk3Y" }
 links:
   - { label: See the project files, url: "https://github.com/iliasr479/Diode-Digital-Thermometer" }
 gallery: []

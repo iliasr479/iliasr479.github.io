@@ -12,8 +12,6 @@ image: /uploads/transformer-circuit.webp
 imageAlt: Equivalent circuit of the transformer with its measured resistances and reactances
 imageCaption: The equivalent circuit, from our open-circuit and short-circuit tests
 numbers: []
-videos:
-  - { title: "Demonstration of the transformer", url: "https://youtu.be/2rw3umaXOuo" }
 links:
   - { label: See the project files, url: "https://github.com/iliasr479/Single-Phase-Transformer" }
 gallery: []

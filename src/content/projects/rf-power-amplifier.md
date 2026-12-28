@@ -15,8 +15,6 @@ numbers:
   - { label: Saturated output, value: 17 dBm }
 course: "EEE 466, Analog Integrated Circuits and Design Laboratory"
 tools: [Cadence Virtuoso, QUCS Studio]
-videos:
-  - { title: "Course presentation of the first version, before the redesign for the paper", url: "https://youtu.be/OEaMlSve1Es" }
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/ICECTE69292.2026.11429413" }
   - { label: See the design files, url: "https://github.com/iliasr479/Class-A-RF-Power-Amplifier-433MHz" }

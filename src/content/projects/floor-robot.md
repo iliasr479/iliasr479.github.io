@@ -14,9 +14,6 @@ video: /uploads/floor-robot-run.mp4
 videoCaption: The robot finding its way around a box by itself
 course: EEE 318
 tools: [Arduino, Sonar sensors, Bluetooth]
-videos:
-  - { title: "Project update, part 1", url: "https://youtu.be/7X9csCMasEo" }
-  - { title: "Project update, part 2", url: "https://youtu.be/tgzcz76m2sY" }
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/RAAICON69033.2025.11502377" }
   - { label: See the code, url: "https://github.com/iliasr479/Mop-Bot-An-Autonomous-Floor-Cleaner" }
