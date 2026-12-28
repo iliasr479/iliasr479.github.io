@@ -3,7 +3,7 @@ title: "Low-Cost Electro-Optical LED Characterization and Classification: A Devi
 authors: M. A. H. Kanon, I. Ahmad, et al.
 venue: Conference paper
 date: 2026-10-01
-status: Under review
+status: Conditionally accepted
 note: ""
 link: ""
 project: led-analyzer

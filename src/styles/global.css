@@ -53,6 +53,7 @@ a { color: var(--yellow); text-underline-offset: 3px; } a:hover { color: #fff; }
 /* the chip viewer sits in a package, with pads on all four sides */
 .padded { --pad: repeating-linear-gradient(90deg, var(--yellow) 0 18px, transparent 18px 32px); --padv: repeating-linear-gradient(0deg, var(--yellow) 0 18px, transparent 18px 32px);
   padding: 34px; background: var(--pad) 40px 8px / calc(100% - 80px) 16px no-repeat, var(--pad) 40px calc(100% - 8px) / calc(100% - 80px) 16px no-repeat, var(--padv) 8px 40px / 16px calc(100% - 80px) no-repeat, var(--padv) calc(100% - 8px) 40px / 16px calc(100% - 80px) no-repeat, var(--frame); }
+.motto { display: grid; grid-template-columns: 1fr auto; gap: 14px 32px; align-items: center; margin-bottom: 56px; } .motto svg { width: 100%; height: 56px; } .motto path { fill: none; stroke: var(--teal); stroke-width: 3; vector-effect: non-scaling-stroke; } .motto p { font: 600 24px/1.3 var(--display); margin: 0; }
 .hint { font-size: 19px; }
 .die { background: var(--frame); padding: 14px; }
 .pads { height: 26px; background: repeating-linear-gradient(90deg, var(--yellow) 0 26px, transparent 26px 46px); }
@@ -126,6 +127,7 @@ footer ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 40p
   .wrap { padding-inline: 18px; } .top { padding-block: 12px; } .top nav { order: 3; width: 100%; justify-content: space-between; gap: 0 10px; font-size: 16px; }
   .top { position: relative; } .menu { position: static; } .menu div { right: 18px; }
   .hero { padding-block: 16px 44px; } .die { padding: 10px; } .floorplan { grid-template-columns: 1fr; grid-auto-rows: auto; padding: 10px; margin: 10px 0; }
+  .motto { grid-template-columns: 1fr; margin-bottom: 40px; }
   .tile.tall { grid-row: auto; } .tile { min-height: 128px; } .tile img { flex: none; height: 180px; } .pads { height: 18px; }
   .news li { grid-template-columns: 1fr; } .band, .section { padding-block: 44px; }
   .prose table { font-size: 15px; } .prose th, .prose td { padding-right: 10px; }

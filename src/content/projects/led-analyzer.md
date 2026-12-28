@@ -5,7 +5,7 @@ order: 5
 year: "2026"
 color: blue
 areas: [Machine learning, Embedded systems]
-context: Paper under review
+context: Paper conditionally accepted
 role: I built and tested the photodiode and color-sensor measurements, and trained models.
 image: /uploads/led-tester.webp
 imageAlt: A lit blue LED facing sensors on a breadboard, wired to an Arduino

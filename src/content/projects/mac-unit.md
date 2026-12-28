@@ -17,6 +17,8 @@ numbers:
   - { label: DRC errors, value: "0" }
 course: EEE 468, VLSI Laboratory
 tools: [Verilog, SystemVerilog, Cadence Genus, Cadence Innovus, Cadence Virtuoso, Yosys, OpenROAD]
+videos:
+  - { title: "The commercial flow, from RTL to layout", url: "https://youtu.be/y4V6kCBftXc" }
 links:
   - { label: See the code, url: "https://github.com/iliasr479/RTL-to-GDSII-MAC-FIFO-Accelerator" }
   - { label: Open the dataset, url: "https://doi.org/10.17632/9h996rshsm.2" }

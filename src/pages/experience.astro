@@ -7,7 +7,7 @@ import data from '../data/cv.json';
 <Base title="Experience" description="Education, research, work, skills and awards of Ilias Ahmad.">
   <PageHead title="Experience" color="blue" />
   <div class="wrap body">
-    <section class="stack"><h2>Education</h2><EntryList items={data.education} heading="h3" /></section>
+    <section class="stack"><h2>Education</h2><EntryList items={data.education} heading="h3" />{data.admission && <p class="admission">{data.admission}</p>}</section>
     <section class="stack"><h2>Research</h2><EntryList items={data.research} heading="h3" /></section>
     <section class="stack"><h2>Work</h2><EntryList items={data.work} heading="h3" /></section>
     <section class="stack"><h2>Skills</h2><dl>{data.skills.map((s) => <div><dt>{s.title}</dt><dd>{s.text}</dd></div>)}</dl></section>
@@ -16,6 +16,7 @@ import data from '../data/cv.json';
   </div>
 </Base>
 <style>
+  .admission { max-width: 72ch; padding-top: 24px; border-top: 1px solid #6a3b79; }
   dl { margin: 0; } dl div { display: grid; grid-template-columns: 220px 1fr; gap: 4px 24px; padding: 14px 0; border-top: 1px solid #6a3b79; }
   dt { font: 600 19px/1.4 var(--display); } dd { margin: 0; max-width: 72ch; }
   @media (max-width: 560px) { dl div { grid-template-columns: 1fr; } }

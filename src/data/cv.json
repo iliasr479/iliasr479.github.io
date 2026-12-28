@@ -25,6 +25,7 @@
       "text": "GPA 5.00 out of 5.00."
     }
   ],
+  "admission": "In the 2020 university admission tests I placed 8th at Rajshahi University, 164th at Dhaka University, 196th at BUET and 224th in the joint test of the engineering universities. I went to BUET.",
   "research": [
     {
       "title": "AI accelerator and in-memory computing architectures",
@@ -109,6 +110,10 @@
     {
       "title": "Talent Pool Scholarship, Rajshahi Board, JSC",
       "dates": "2015"
+    },
+    {
+      "title": "General Scholarship, PEC",
+      "dates": "2012"
     }
   ]
 }

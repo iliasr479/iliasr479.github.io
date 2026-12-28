@@ -41,7 +41,7 @@ const publications = defineCollection({
     authors: z.string(),
     venue: z.string(),
     date: z.coerce.date(),
-    status: z.enum(['Published', 'Presented', 'Accepted', 'Under review']),
+    status: z.enum(['Published', 'Presented', 'Accepted', 'Conditionally accepted', 'Under review']),
     note: optional,
     link: optional,
     project: optional,

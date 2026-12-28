@@ -39,7 +39,7 @@ content:
         type: select
         required: true
         options:
-          values: [Published, Presented, Accepted, Under review]
+          values: [Published, Presented, Accepted, Conditionally accepted, Under review]
       - { name: note, label: Note, type: string, description: "Optional, for example: First author." }
       - { name: link, label: Link to the paper, type: string, description: Optional. Best is the DOI, starting with https://doi.org/ }
       - { name: project, label: Matching project, type: string, description: "Optional. The last part of the project's address, for example mac-unit" }
@@ -120,6 +120,7 @@ content:
       - { name: headline, label: Big headline, type: string, required: true }
       - { name: intro, label: Text beside the headline, type: text, required: true }
       - { name: lookingFor, label: What you are looking for, type: string, required: true }
+      - { name: motto, label: Your line on the home page, type: string, description: Leave empty to hide it. }
       - { name: affiliation, label: Department and university, type: string, required: true }
       - { name: location, label: City and country, type: string, required: true }
       - { name: email, label: Public email, type: string, required: true }
@@ -187,6 +188,7 @@ content:
           - { name: place, label: Where, type: string }
           - { name: dates, label: Dates, type: string }
           - { name: text, label: Details, type: text }
+      - { name: admission, label: University admission tests, type: text, description: Shown under Education. Leave empty to hide it. }
       - name: research
         label: Research
         type: object

@@ -13,6 +13,9 @@ imageAlt: Red full-face motorcycle helmet on a lab table with its electronics ta
 numbers: []
 course: "EEE 416, Microprocessor and Embedded System Laboratory"
 tools: [Arduino, 433 MHz RF modules, MQ-3 alcohol sensor, MPU6050 motion sensor]
+videos:
+  - { title: "The helmet in use", url: "https://youtu.be/sKNY8z3gPoA" }
+  - { title: "The project explained", url: "https://youtu.be/9-kLucjZLdM" }
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/QPAIN69676.2026.11545890" }
   - { label: See the code, url: "https://github.com/iliasr479/Enhanced-Smart-Helmet-for-Rider-Safety-and-Accident-Alerts" }

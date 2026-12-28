@@ -7,6 +7,9 @@ export const getProjects = async () =>
 export const getPublications = async () =>
   (await getCollection('publications')).sort((a, b) => +b.data.date - +a.data.date);
 
+/** Papers that are not out yet. They get their own list. */
+export const isPending = (status: string) => status === 'Conditionally accepted' || status === 'Under review';
+
 export const getNews = async () => (await getCollection('news')).sort((a, b) => +b.data.date - +a.data.date);
 
 export const monthYear = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });

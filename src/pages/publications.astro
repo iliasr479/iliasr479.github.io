@@ -3,14 +3,14 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import PublicationList from '../components/PublicationList.astro';
 import profile from '../data/profile.json';
-import { getPublications } from '../lib';
-const review = (await getPublications()).some((p) => p.data.status === 'Under review');
+import { getPublications, isPending } from '../lib';
+const pending = (await getPublications()).some((p) => isPending(p.data.status));
 ---
 <Base title="Publications" description="Papers by Ilias Ahmad on MAC units, RF circuits, 2D materials and embedded systems.">
   <PageHead title="Publications" color="teal" />
   <div class="wrap body">
-    <section class="stack"><h2>Published and presented</h2><PublicationList heading="h3" underReview={false} /></section>
-    {review && <section class="stack"><h2>Under review</h2><PublicationList heading="h3" underReview={true} /></section>}
-    <p>The same list is on <a href={profile.scholar}>Google Scholar</a>.</p>
+    {profile.scholar && <p style="margin-bottom:36px"><a class="button" href={profile.scholar}>My Google Scholar profile</a></p>}
+    <section class="stack"><h2>Published and presented</h2><PublicationList heading="h3" pending={false} /></section>
+    {pending && <section class="stack"><h2>On the way</h2><PublicationList heading="h3" pending={true} /></section>}
   </div>
 </Base>
