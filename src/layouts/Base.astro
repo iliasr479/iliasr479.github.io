@@ -38,6 +38,7 @@ const person = {
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    {profile.oldSite && <p class="old-site"><span class="wrap">This is my new website. <a href={profile.oldSite}>Visit my earlier website</a></span></p>}
     <header class="wrap top">
       <a class="brand" href="/">{profile.name}</a>
       <nav aria-label="Main">

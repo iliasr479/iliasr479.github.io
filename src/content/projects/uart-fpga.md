@@ -2,7 +2,7 @@
 title: UART on an FPGA
 summary: A serial transmitter and receiver with parity checking, written in Verilog and run on a real board.
 order: 7
-year: "2024"
+year: "2025"
 color: teal
 context: Course project at BUET
 image: /uploads/uart-fpga.webp
