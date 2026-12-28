@@ -11,6 +11,10 @@ role: I built the RF link between the helmet and the bike.
 image: /uploads/helmet-red.webp
 imageAlt: Red full-face motorcycle helmet on a lab table with its electronics taped to the back
 numbers: []
+tools: [Arduino, 433 MHz RF modules, MQ-3 alcohol sensor, MPU6050 motion sensor]
+videos:
+  - { title: "The helmet in use", url: "https://youtu.be/sKNY8z3gPoA" }
+  - { title: "The project explained", url: "https://youtu.be/9-kLucjZLdM" }
 links:
   - { label: Read the paper, url: "https://doi.org/10.1109/QPAIN69676.2026.11545890" }
   - { label: See the code, url: "https://github.com/iliasr479/Enhanced-Smart-Helmet-for-Rider-Safety-and-Accident-Alerts" }

@@ -7,4 +7,5 @@ status: Under review
 note: First author
 link: ""
 project: ws2-gas-sensing
+topics: [2D materials, Density functional theory, Gas sensors]
 ---

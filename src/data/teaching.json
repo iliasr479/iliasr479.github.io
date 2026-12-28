@@ -19,14 +19,35 @@
       "place": "My YouTube channel",
       "dates": "in Bengali",
       "text": "Playlists on physics, chemistry and mathematics, quick calculation, and the BUET and Dhaka University admission tests.",
-      "url": "https://youtube.com/@ilias_buet"
+      "url": "https://www.youtube.com/@ilias_buet"
     },
     {
       "role": "Video-editing workshop",
       "place": "BUET Journalist Society",
       "dates": "Nov 2024",
-      "text": "A four-hour hands-on session for about 15 students. The link opens the recording.",
+      "text": "A four-hour hands-on session for about 15 students, on cutting, color, sound, animation and object tracking in CapCut. The link opens the recording.",
       "url": "https://youtu.be/4WxxCzIIyDU"
+    },
+    {
+      "role": "Physics instructor",
+      "place": "Biggan Class",
+      "dates": "",
+      "text": "",
+      "url": ""
+    },
+    {
+      "role": "Science editor",
+      "place": "BSWA, Dhaka",
+      "dates": "",
+      "text": "",
+      "url": ""
+    },
+    {
+      "role": "Writer of Math Plus",
+      "place": "Reader Plus Publication",
+      "dates": "",
+      "text": "",
+      "url": ""
     }
   ],
   "lectures": [

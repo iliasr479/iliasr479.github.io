@@ -25,6 +25,9 @@ const projects = defineCollection({
     imageCaption: optional,
     video: optional,
     videoCaption: optional,
+    course: optional,
+    tools: list(z.string()),
+    videos: list(z.object({ title: z.string(), url: z.string() })),
     numbers: list(z.object({ label: z.string(), value: z.coerce.string() })),
     links: list(link),
     gallery: list(z.object({ image: z.string(), caption: z.string() })),
@@ -42,6 +45,8 @@ const publications = defineCollection({
     note: optional,
     link: optional,
     project: optional,
+    part: optional,
+    topics: list(z.string()),
   }),
 });
 

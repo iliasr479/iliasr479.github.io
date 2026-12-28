@@ -6,16 +6,18 @@ import '@fontsource/inter/latin-500.css';
 import '@fontsource/inter/latin-600.css';
 import '../styles/global.css';
 import profile from '../data/profile.json';
+import { profileLinks } from '../lib';
 
 interface Props { title?: string; description?: string; image?: string }
 const { title, description = profile.intro, image = '/og.jpg' } = Astro.props;
 const fullTitle = title ? `${title} | ${profile.name}` : `${profile.name} | Digital hardware for AI`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const nav = [['Research', '/research/'], ['Publications', '/publications/'], ['Projects', '/projects/'], ['CV', '/cv/']];
+const more = [['Experience', '/experience/'], ['Teaching', '/teaching/'], ['Leadership', '/leadership/'], ['Creative work', '/creative/'], ['Travel', '/travel/'], ['About me', '/about/'], ['Contact', '/contact/']];
 const person = {
   '@context': 'https://schema.org', '@type': 'Person', name: profile.name, url: Astro.site?.href,
   jobTitle: 'Research Assistant', alumniOf: 'Bangladesh University of Engineering and Technology',
-  sameAs: [profile.scholar, profile.github, profile.linkedin, profile.orcid].filter(Boolean),
+  sameAs: profileLinks.map(([, url]) => url),
 };
 ---
 <!doctype html>
@@ -43,6 +45,10 @@ const person = {
       <a class="brand" href="/">{profile.name}</a>
       <nav aria-label="Main">
         {nav.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+        <details class="menu">
+          <summary>More</summary>
+          <div>{more.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'page' : undefined}>{label}</a>)}</div>
+        </details>
       </nav>
       <a class="button" href={`mailto:${profile.email}`}>Email me</a>
     </header>
@@ -51,14 +57,23 @@ const person = {
       <div class="wrap">
         <div>
           <strong>{profile.lookingFor}</strong>
-          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href={`mailto:${profile.email}`}>{profile.email}</a><br />
+          <a href="/contact/" style="display:inline-block;padding:8px 0">All ways to reach me</a>
         </div>
         <div>{profile.affiliation}<br />{profile.location}</div>
         <ul>
-          {[['Google Scholar', profile.scholar], ['GitHub', profile.github], ['LinkedIn', profile.linkedin], ['ORCID', profile.orcid]]
-            .filter(([, url]) => url).map(([label, url]) => <li><a href={url}>{label}</a></li>)}
+          {profileLinks.map(([label, url]) => <li><a href={url}>{label}</a></li>)}
         </ul>
       </div>
     </footer>
+    <a class="to-top no-print" href="#main" aria-label="Back to top" hidden>↑</a>
+    <script>
+      const menu = document.querySelector<HTMLDetailsElement>('.menu')!, up = document.querySelector<HTMLElement>('.to-top')!;
+      document.addEventListener('click', (e) => { if (!menu.contains(e.target as Node)) menu.open = false; });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary')!.focus(); } });
+      const show = () => { up.hidden = scrollY < 1200; };
+      addEventListener('scroll', show, { passive: true }); show();
+      up.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0 }); document.querySelector<HTMLElement>('.brand')!.focus({ preventScroll: true }); });
+    </script>
   </body>
 </html>

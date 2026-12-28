@@ -7,4 +7,6 @@ status: Under review
 note: ""
 link: ""
 project: led-analyzer
+part: I built and tested the photodiode and color-sensor measurements, and trained models.
+topics: [Optoelectronics, Machine learning]
 ---

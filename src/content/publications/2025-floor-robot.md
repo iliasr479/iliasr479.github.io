@@ -7,4 +7,5 @@ status: Published
 note: ""
 link: "https://doi.org/10.1109/RAAICON69033.2025.11502377"
 project: floor-robot
+topics: [Robotics, Embedded systems]
 ---

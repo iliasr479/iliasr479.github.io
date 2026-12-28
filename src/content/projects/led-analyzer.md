@@ -10,6 +10,8 @@ role: I built and tested the photodiode and color-sensor measurements, and train
 image: /uploads/led-tester.webp
 imageAlt: A lit blue LED facing sensors on a breadboard, wired to an Arduino
 numbers: []
+course: EEE 460
+tools: [Arduino, Python, scikit-learn, Streamlit]
 links:
   - { label: See the code, url: "https://github.com/iliasr479/OPTICAL-quality-analysis-AND-CLASSIFICATION-OF-LEDS" }
 gallery:

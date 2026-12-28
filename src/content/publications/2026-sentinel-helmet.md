@@ -7,4 +7,6 @@ status: Published
 note: First author
 link: "https://doi.org/10.1109/QPAIN69676.2026.11545890"
 project: sentinel-helmet
+part: I built the RF link between the helmet and the bike.
+topics: [Embedded systems, Road safety]
 ---

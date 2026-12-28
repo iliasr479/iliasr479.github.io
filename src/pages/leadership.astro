@@ -6,5 +6,8 @@ import data from '../data/leadership.json';
 ---
 <Base title="Leadership" description="Leadership work by Ilias Ahmad.">
   <PageHead title="Leadership" color="blue" />
-  <div class="wrap body"><EntryList items={data.items} /></div>
+  <div class="wrap body">
+    <section class="stack"><EntryList items={data.items} /></section>
+    {data.earlier.length > 0 && <section class="stack"><h2>Clubs and earlier roles</h2><EntryList items={data.earlier} heading="h3" /></section>}
+  </div>
 </Base>

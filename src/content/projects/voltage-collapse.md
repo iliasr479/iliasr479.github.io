@@ -7,6 +7,9 @@ color: blue
 areas: [Machine learning]
 context: Course project at BUET
 numbers: []
+course: "EEE 306, Power Systems"
+tools: [Python, scikit-learn]
+team: "Sheikh Tariful Islam, Md. Nasimul Islam Nayem, Ilias Ahmad, Abdullah Al Mamun, Abdullah Al Zaber, Md. Kamal Al Hasan"
 links:
   - { label: See the code, url: "https://github.com/iliasr479/Voltage-Collapse-Prediction-Using-Machine-Learning-" }
 gallery: []

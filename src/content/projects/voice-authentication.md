@@ -7,6 +7,9 @@ color: pink
 areas: [Signal processing]
 context: Course project at BUET
 numbers: []
+course: "EEE 312, Digital Signal Processing"
+tools: [MATLAB]
+team: "Sheikh Tariful Islam, Md. Nasimul Islam Nayem, Ilias Ahmad, Abdullah Al Mamun"
 links:
   - { label: See the project files, url: "https://github.com/iliasr479/Bengali-Voice-Login" }
 gallery: []

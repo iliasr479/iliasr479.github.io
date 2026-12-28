@@ -7,4 +7,6 @@ status: Presented
 note: Oral presentation, given by me
 link: ""
 project: mac-unit
+part: I wrote most of the RTL, ran the output-delay sweep, reran the 8-bit and 32-bit sweeps in both flows for the reviewers, and gave the talk.
+topics: [Digital design, Physical design, Open-source EDA]
 ---

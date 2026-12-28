@@ -9,6 +9,9 @@ context: Course project at BUET
 image: /uploads/hamming-correction.webp
 imageAlt: The error correction panel, breadboards with red and green lights and many jumper wires
 numbers: []
+course: "EEE 310, Communication Systems Laboratory"
+tools: [Logic chips, Breadboards]
+team: "Sheikh Tariful Islam, Md. Nasimul Islam Nayem, Ilias Ahmad, Abdullah Al Mamun, Abdullah Al Zaber, Md. Kamal Al Hasan"
 links:
   - { label: See the project files, url: "https://github.com/iliasr479/Hamming-Code-Error-Correction" }
 gallery:

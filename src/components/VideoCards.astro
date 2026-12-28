@@ -1,0 +1,20 @@
+---
+interface Props { videos: { title: string; url: string; text?: string; dates?: string }[]; color?: string; heading?: 'h2' | 'h3' }
+const { videos, color = 'pink', heading: H = 'h3' } = Astro.props;
+// Works for youtu.be/ID and youtube.com/watch?v=ID links.
+const picture = (url: string) => {
+  const id = url.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/)?.[1];
+  return id && `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+};
+---
+<div class="cards">
+  {videos.map((v) => (
+    <a class:list={['card', color]} href={v.url}>
+      {picture(v.url) && <img src={picture(v.url)} alt="" loading="lazy" />}
+      <div><H>{v.title}</H>{v.text}<small>{v.dates && `${v.dates}. `}Watch on YouTube</small></div>
+    </a>
+  ))}
+</div>
+<style>
+  .card img { aspect-ratio: 16 / 9; } .cards { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 380px)); }
+</style>
