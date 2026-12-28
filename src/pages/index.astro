@@ -34,7 +34,8 @@ const tiles = [
       <p class="seek">{profile.lookingFor}</p>
       <div class="actions"><a class="button" href="#projects">See my work</a><a class="button line" href="/cv/">Read my CV</a></div>
     </div>
-    <div class="padded"><ChipStages title="Our MAC unit, from floorplan to layout" /></div>
+    {/* The portrait leads. Without one, the chip viewer takes its place. */}
+    <div class="padded">{profile.photo ? <img src={profile.photo} alt={profile.photoAlt || profile.name} /> : <ChipStages title="Our MAC unit, from floorplan to layout" />}</div>
   </section>
 
   <nav class="wrap" aria-label="Site map, drawn as a chip" style="padding-bottom:60px">
@@ -56,7 +57,7 @@ const tiles = [
       <>
         <section class={`band ${p.color}`} id={i ? undefined : 'projects'}>
           <div class:list={['wrap', { split: p.image }]}>
-            {p.image && (
+            {profile.photo && project.id === 'mac-unit' ? <ChipStages title="From floorplan to layout, open-source flow" /> : p.image && (
               <div class="shot">
                 <img src={p.image} alt={p.imageAlt ?? ''} loading="lazy" />
                 {p.imageCaption && <p class="cap">{p.imageCaption}</p>}

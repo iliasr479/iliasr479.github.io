@@ -55,6 +55,7 @@ a { color: var(--yellow); text-underline-offset: 3px; } a:hover { color: #fff; }
 .tile.tall { grid-row: span 2; background: var(--metal-v); }
 .tile b { font: 700 28px/1.1 var(--display); } .tile.tall b { font-size: 34px; }
 .tile span { background: var(--pale); padding: 9px 12px; font-weight: 500; line-height: 1.45; }
+.padded > img { width: 100%; }
 /* pointing at a block sends data along the pads */
 .die:has(.tile:hover, .tile:focus-visible) .pads { animation: stream .7s linear infinite; }
 @keyframes stream { to { background-position-x: 46px; } }

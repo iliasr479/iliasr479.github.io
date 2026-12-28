@@ -10,8 +10,8 @@
   "github": "https://github.com/iliasr479",
   "linkedin": "https://www.linkedin.com/in/ilias-ahmad",
   "orcid": "https://orcid.org/0009-0006-2477-132X",
-  "photo": "",
-  "photoAlt": "",
+  "photo": "/uploads/ilias-at-the-lab-bench.webp",
+  "photoAlt": "Ilias Ahmad at a lab bench, behind the wired breadboards of a Hamming code circuit",
   "cvPdf": "/uploads/Ilias_Ahmad_CV.pdf",
   "about": "I am an electrical engineer from Bangladesh. I graduated from BUET in June 2026 with a degree in Electrical and Electronic Engineering, and Electronics and Photonics as my major.\n\nMy work so far runs from atoms to chips. For my thesis I studied a sheet of material one layer thick, and asked whether it could sense toxic gas. At the circuit level, I worked with a team on a radio amplifier for 433 MHz.\n\nThe project that shaped me most is the multiply-accumulate unit. I wrote most of the RTL, and our team carried it all the way to layout, first with commercial tools and then with open-source ones. Watching code turn into metal and transistors settled what I want to do. It also showed me where the harder problem is: the arithmetic is cheap, but bringing the data to it is not.\n\nThat is what I work on now. I am a research assistant with Prof. A. B. M. Harun-Ur-Rashid at BUET, studying AI accelerators and in-memory computing.\n\nNext, I want to do a Ph.D. and help build AI hardware that is faster, more reliable and wastes less energy. In the long run I hope to teach at a university and keep doing research.",
   "outside": "I travel whenever I can, and I like to take photographs along the way. My favorite kind of evening is a quiet hilltop with the moon up.\n\nI also edit video. I once taught a four-hour editing workshop for about 15 students at the BUET Journalist Society."

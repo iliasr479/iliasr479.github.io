@@ -115,7 +115,7 @@ content:
       - { name: github, label: GitHub, type: string }
       - { name: linkedin, label: LinkedIn, type: string }
       - { name: orcid, label: ORCID, type: string }
-      - { name: photo, label: Portrait, type: image, description: Shown on the About me page. }
+      - { name: photo, label: Portrait, type: image, description: Shown on the home page and the About me page. }
       - { name: photoAlt, label: What the portrait shows, type: string, description: Read aloud to people who cannot see the picture. }
       - name: cvPdf
         label: CV (PDF)
