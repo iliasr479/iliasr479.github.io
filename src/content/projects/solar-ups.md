@@ -4,6 +4,7 @@ summary: A small uninterruptible power supply that charges a 12 V battery from a
 order: 8
 year: "2025"
 color: orange
+areas: [Analog and power]
 hidden: false
 context: Course project at BUET
 image: /uploads/solar-ups.webp

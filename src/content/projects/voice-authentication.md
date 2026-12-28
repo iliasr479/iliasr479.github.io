@@ -4,6 +4,7 @@ summary: A MATLAB system that checks a person's identity from recorded Bengali s
 order: 11
 year: "2024"
 color: pink
+areas: [Signal processing]
 context: Course project at BUET
 numbers: []
 links:

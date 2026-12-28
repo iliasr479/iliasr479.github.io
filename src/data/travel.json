@@ -1,5 +1,45 @@
 {
-  "intro": "Some of the places in Bangladesh I have been to so far.",
+  "intro": "I have been to {visited} of the {total} districts of Bangladesh so far, in all eight divisions.",
+  "districts": [
+    "Gazipur",
+    "Gopalganj",
+    "Tangail",
+    "Dhaka",
+    "Narsingdi",
+    "Narayanganj",
+    "Faridpur",
+    "Cox's Bazar",
+    "Cumilla",
+    "Khagrachhari",
+    "Chattogram",
+    "Feni",
+    "Bandarban",
+    "Rangamati",
+    "Moulvibazar",
+    "Sylhet",
+    "Habiganj",
+    "Jhalokathi",
+    "Patuakhali",
+    "Barguna",
+    "Barishal",
+    "Kushtia",
+    "Khulna",
+    "Bagerhat",
+    "Meherpur",
+    "Chapainawabganj",
+    "Joypurhat",
+    "Naogaon",
+    "Natore",
+    "Pabna",
+    "Bogura",
+    "Rajshahi",
+    "Sirajganj",
+    "Gaibandha",
+    "Jamalpur",
+    "Netrokona",
+    "Mymensingh"
+  ],
+  "placesTitle": "A few of the places",
   "places": [
     {
       "name": "Sajek Valley",
@@ -42,6 +82,34 @@
       "text": "A green weekend escape just north of Dhaka.",
       "lat": 24.0,
       "lon": 90.42
+    }
+  ],
+  "abroadTitle": "India",
+  "abroadIntro": "From the plains of Bengal to the mountains of Ladakh, some of it on a bike.",
+  "abroad": [
+    {
+      "name": "West Bengal",
+      "text": "Kolkata, with its many historic places, and Darjeeling up in the hills."
+    },
+    {
+      "name": "Sikkim",
+      "text": "South Sikkim and North Sikkim."
+    },
+    {
+      "name": "Delhi",
+      "text": "Delhi and New Delhi."
+    },
+    {
+      "name": "Agra",
+      "text": "For the Taj Mahal."
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "text": "Rode a bike through different parts of Kashmir."
+    },
+    {
+      "name": "Ladakh",
+      "text": "Rode a bike here too."
     }
   ]
 }

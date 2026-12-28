@@ -54,6 +54,7 @@ a { color: var(--yellow); text-underline-offset: 3px; } a:hover { color: #fff; }
 .floorplan { margin: 14px 0; padding: 14px; background: var(--panel); display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: minmax(178px, auto); gap: 12px; }
 .tile { padding: 22px; color: var(--ink); text-decoration: none; background: var(--metal-h); display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
 .tile.tall { grid-row: span 2; background: var(--metal-v); }
+.tile:last-child { grid-column: span 2; }
 .tile b { font: 700 28px/1.1 var(--display); } .tile.tall b { font-size: 34px; }
 .tile span { background: var(--pale); padding: 9px 12px; font-weight: 500; line-height: 1.45; }
 .padded > img { width: 100%; }
@@ -95,6 +96,9 @@ a { color: var(--yellow); text-underline-offset: 3px; } a:hover { color: #fff; }
 .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 10px solid var(--c); border-bottom: 0; }
 .card div { padding: 18px 20px 22px; } .card h2, .card h3 { font-size: 23px; margin-bottom: 8px; } .card small { display: block; margin-top: 12px; font-size: 15px; font-weight: 600; }
 .card.plain { background: var(--metal-h); justify-content: flex-end; } .card.plain div { background: var(--pale); margin: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; } .chips[hidden], .card[hidden] { display: none; }
+.chips button { font: 600 16px/1.2 Inter, Arial, sans-serif; min-height: 44px; padding: 8px 16px; border: 0; background: var(--frame); color: var(--text); cursor: pointer; }
+.chips button:hover { background: #6a3b79; } .chips button[aria-pressed='true'] { background: var(--yellow); color: var(--ink); }
 .cap { margin: 10px 0 0; font-size: 16px; }
 .more { margin-top: 56px; } .after { margin-top: 26px; }
 .clip { margin-top: 48px; max-width: 340px; } .clip video { display: block; width: 100%; }
@@ -117,7 +121,7 @@ footer ul { list-style: none; margin: 0; padding: 0; } footer li a { display: in
 @media (max-width: 560px) {
   .wrap { padding-inline: 18px; } .top { padding-block: 12px; } .top nav { order: 3; width: 100%; justify-content: space-between; gap: 0 14px; }
   .hero { padding-block: 16px 44px; } .die { padding: 10px; } .floorplan { grid-template-columns: 1fr; grid-auto-rows: auto; padding: 10px; margin: 10px 0; }
-  .tile.tall { grid-row: auto; } .tile { min-height: 128px; } .tile img { flex: none; height: 180px; } .pads { height: 18px; }
+  .tile.tall { grid-row: auto; } .tile:last-child { grid-column: auto; } .tile { min-height: 128px; } .tile img { flex: none; height: 180px; } .pads { height: 18px; }
   .news li { grid-template-columns: 1fr; } .band, .section { padding-block: 44px; }
   .prose table { font-size: 15px; } .prose th, .prose td { padding-right: 10px; }
 }

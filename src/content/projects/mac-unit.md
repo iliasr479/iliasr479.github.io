@@ -4,6 +4,7 @@ summary: The same multiply-accumulate design, taken to layout on a commercial 45
 order: 1
 year: "2026"
 color: pink
+areas: [Chips and digital design]
 context: Paper presented at ICECE 2026
 team: Mohammad Al Hosan Kanon, Ilias Ahmad, Sheikh Tariful Islam, Nafis Sadik, Sohan Ahmed Rifat, Md. Alamgir Islam, Archishman Sarkar
 role: I wrote most of the RTL, ran the output-delay sweep, reran the 8-bit and 32-bit sweeps in both flows for the reviewers, and gave the talk.

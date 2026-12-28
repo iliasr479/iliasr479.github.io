@@ -22,4 +22,4 @@ To change your CV, open "Your details" and choose a new PDF under "CV (PDF)". Th
 
 ## For a developer
 
-Astro static site. `npm ci`, then `npm run dev` to work on it, or `npm run build` to build into `dist/`. Needs Node 22.23.4 or newer. `src/data/cv.json` belonged to an earlier CV page and is not used now.
+Astro static site. `npm ci`, then `npm run dev` to work on it, or `npm run build` to build into `dist/`. Needs Node 22.23.4 or newer. `src/data/cv.json` fills the Experience page. The district map in `src/data/bangladesh.json` comes from geoBoundaries (CC BY 4.0).

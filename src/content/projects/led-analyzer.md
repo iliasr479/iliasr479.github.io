@@ -4,6 +4,7 @@ summary: A low-cost bench that measures an LED and uses machine learning to sort
 order: 5
 year: "2026"
 color: blue
+areas: [Machine learning, Embedded systems]
 context: Paper under review
 role: I built and tested the photodiode and color-sensor measurements, and trained models.
 image: /uploads/led-tester.webp

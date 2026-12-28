@@ -4,9 +4,10 @@ summary: A motorcycle that will not start unless the rider wears the helmet and 
 order: 4
 year: "2026"
 color: orange
+areas: [Embedded systems]
 context: Paper at IEEE QPAIN 2026
 team: Ilias Ahmad, Sheikh Tariful Islam
-role: I built the radio link between the helmet and the bike.
+role: I built the RF link between the helmet and the bike.
 image: /uploads/helmet-red.webp
 imageAlt: Red full-face motorcycle helmet on a lab table with its electronics taped to the back
 numbers: []
@@ -17,7 +18,7 @@ gallery:
   - { image: /uploads/helmet-electronics.webp, caption: The helmet unit before it was covered }
   - { image: /uploads/helmet-bike-unit.webp, caption: The bike unit that listens to the helmet and controls the motor }
 ---
-A helmet only protects a rider who wears it. SentinelHelmet is two units that talk by radio: one in the helmet, one on the bike.
+A helmet only protects a rider who wears it. SentinelHelmet is two units that talk over an RF link: one in the helmet, one on the bike.
 
 ## How it works
 

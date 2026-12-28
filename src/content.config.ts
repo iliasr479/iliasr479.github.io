@@ -16,6 +16,7 @@ const projects = defineCollection({
     year: z.coerce.string(),
     color: z.enum(['pink', 'teal', 'yellow', 'violet', 'blue', 'orange']).default('violet'),
     hidden: z.boolean().nullish().transform((v) => v ?? false),
+    areas: list(z.string()),
     context: optional,
     team: optional,
     role: optional,

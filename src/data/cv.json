@@ -1,22 +1,96 @@
 {
   "education": [
-    { "title": "B.Sc. in Electrical and Electronic Engineering", "place": "Bangladesh University of Engineering and Technology (BUET)", "dates": "Nov 2021 – Jun 2026", "text": "Major in Electronics and Photonics. CGPA 3.69 / 4.00 (3.80 in the final term)." }
+    {
+      "title": "B.Sc. in Electrical and Electronic Engineering",
+      "place": "Bangladesh University of Engineering and Technology (BUET)",
+      "dates": "Nov 2021 – Jun 2026",
+      "text": "Major in Electronics and Photonics. CGPA 3.69 out of 4.00, with 3.80 in the final semester."
+    }
   ],
-  "experience": [
-    { "title": "Research Assistant", "place": "BUET, with Prof. A. B. M. Harun-Ur-Rashid", "dates": "Sep 2026 – present", "text": "AI accelerators, in-memory computing and dataflows." },
-    { "title": "Undergraduate thesis", "place": "BUET, with Prof. Mohammad Jahangir Alam", "dates": "2025 – Jun 2026", "text": "Iridium-doped monolayer WS₂ for high-temperature sensing of toxic gases, studied from first principles." },
-    { "title": "Industrial trainee", "place": "THiNK Group", "dates": "16 – 21 Nov 2025", "text": "" }
+  "research": [
+    {
+      "title": "AI accelerator and in-memory computing architectures",
+      "place": "BUET, with Prof. A. B. M. Harun-Ur-Rashid",
+      "dates": "Sep 2026 – present",
+      "text": "Energy-efficient hardware for AI workloads, with a focus on in-memory computing to cut the movement of data between memory and compute. Exploring accelerator dataflows and design trade-offs for deep neural network inference."
+    },
+    {
+      "title": "First-principles study of iridium-doped WS₂",
+      "place": "BUET, with Prof. Mohammad Jahangir Alam",
+      "dates": "Feb 2025 – Jun 2026",
+      "text": "Density functional theory simulations of one layer of doped WS₂ for sensing CO, NO₂ and SO₂."
+    }
   ],
-  "awards": [
-    { "title": "Dean's List", "dates": "2022, 2023" },
-    { "title": "Technical Scholarship, BUET", "dates": "2022 – 2023" },
-    { "title": "2nd Runner-Up, EEE Day Project Showcasing, BUET", "dates": "2024" }
+  "work": [
+    {
+      "title": "Industrial trainee",
+      "place": "THiNK Group",
+      "dates": "16 – 21 Nov 2025",
+      "text": "Five days of on-site training in practical engineering and industry workflows."
+    },
+    {
+      "title": "Physics content writer and co-editor, part-time",
+      "place": "Panjeree Publications",
+      "dates": "May 2023 – Aug 2024",
+      "text": "Wrote physics material for the Made Easy series and co-edited the Electrical Engineering 1 textbook."
+    },
+    {
+      "title": "Online physics instructor, part-time",
+      "place": "Academic & Admission Pathshala",
+      "dates": "Aug 2022 – Dec 2024",
+      "text": "Taught physics for the HSC and for university admission, and prepared the lectures."
+    }
   ],
   "skills": [
-    { "title": "Languages", "text": "Verilog, SystemVerilog, Python, Tcl, Bash, MATLAB, C/C++, ARM assembly" },
-    { "title": "Chip design", "text": "Cadence Genus, Innovus and Virtuoso; OpenROAD, Yosys and KLayout with IHP SG13G2; Quartus, ModelSim" },
-    { "title": "Circuits and boards", "text": "LTspice, Proteus, AutoCAD; FPGA, Arduino, STM32, ESP32" },
-    { "title": "Materials simulation", "text": "Materials Studio DMol³, Quantum ESPRESSO, VESTA" },
-    { "title": "Everyday tools", "text": "Linux, Docker, Git, LaTeX, Illustrator, CapCut" }
+    {
+      "title": "Programming",
+      "text": "Verilog, SystemVerilog, Python, Tcl, Bash, MATLAB, C, C++, ARMv7 assembly, HTML"
+    },
+    {
+      "title": "Chip design",
+      "text": "RTL design and verification, synthesis, place and route, floorplanning, power mesh, DRC and LVS"
+    },
+    {
+      "title": "Design tools",
+      "text": "Cadence Virtuoso, Genus and Innovus; Yosys, OpenROAD and KLayout with the IHP SG13G2 130 nm kit; Quartus, ModelSim, LTspice, PSpice, Proteus, AutoCAD"
+    },
+    {
+      "title": "Embedded systems",
+      "text": "FPGA, Arduino, STM32 Nucleo, ESP32, Keil µVision, PLC, sensor integration"
+    },
+    {
+      "title": "Materials simulation",
+      "text": "Materials Studio (DMol3), Quantum ESPRESSO, VESTA"
+    },
+    {
+      "title": "Working environment",
+      "text": "Linux, Docker, Git, GNU Make, remote servers"
+    },
+    {
+      "title": "Writing and media",
+      "text": "LaTeX, Microsoft Office, Canva, Illustrator, CapCut"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Dean's List Award, BUET",
+      "dates": "2022 and 2023"
+    },
+    {
+      "title": "Technical Scholarship, BUET",
+      "dates": "2022 – 2023"
+    },
+    {
+      "title": "2nd Runner-Up, Project Showcasing Competition, EEE Day, BUET",
+      "dates": "2024"
+    },
+    {
+      "title": "General Scholarship, Rajshahi Board, SSC",
+      "dates": "2018"
+    },
+    {
+      "title": "Talent Pool Scholarship, Rajshahi Board, JSC",
+      "dates": "2015"
+    }
   ]
 }

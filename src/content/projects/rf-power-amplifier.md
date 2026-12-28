@@ -1,9 +1,10 @@
 ---
 title: A 433 MHz power amplifier
-summary: A Class-A radio-frequency amplifier designed and simulated at transistor level in a 90 nm process kit.
+summary: A Class-A RF amplifier designed and simulated at transistor level in a 90 nm process kit.
 order: 3
 year: "2026"
 color: yellow
+areas: [Analog and power]
 context: Paper at IEEE ICECTE 2026
 team: Mohammad Al Hosan Kanon, Shohan Ahmed Rifat, Ilias Ahmad, Md. Alamgir Islam
 image: /uploads/rf-schematic.webp

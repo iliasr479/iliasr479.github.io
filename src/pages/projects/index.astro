@@ -4,8 +4,28 @@ import PageHead from '../../components/PageHead.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import { getProjects } from '../../lib';
 const projects = await getProjects();
+const areas = [...new Set(projects.flatMap((p) => p.data.areas))];
 ---
 <Base title="Projects" description="Chips, circuits, sensors and robots by Ilias Ahmad.">
   <PageHead title="Projects" color="yellow" text="From chip layouts to things you can hold. Most were built together with classmates." />
-  <div class="wrap body"><div class="cards">{projects.map((project) => <ProjectCard project={project} />)}</div></div>
+  <div class="wrap body">
+    {areas.length > 1 && (
+      <div class="chips" role="group" aria-label="Show projects by area" data-filter hidden>
+        <button type="button" aria-pressed="true" data-area="">All {projects.length}</button>
+        {areas.map((a) => <button type="button" aria-pressed="false" data-area={a}>{a}</button>)}
+      </div>
+    )}
+    <div class="cards">{projects.map((project) => <ProjectCard project={project} />)}</div>
+  </div>
 </Base>
+<script>
+  const bar = document.querySelector<HTMLElement>('[data-filter]');
+  if (bar) {
+    bar.hidden = false;
+    const buttons = [...bar.querySelectorAll('button')], cards = document.querySelectorAll<HTMLElement>('[data-areas]');
+    buttons.forEach((b) => b.addEventListener('click', () => {
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      cards.forEach((c) => { c.hidden = Boolean(b.dataset.area) && !c.dataset.areas!.split('|').includes(b.dataset.area!); });
+    }));
+  }
+</script>

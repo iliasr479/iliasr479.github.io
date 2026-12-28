@@ -4,6 +4,7 @@ summary: An error-correcting encoder and decoder built from logic chips on a boa
 order: 10
 year: "2024"
 color: violet
+areas: [Chips and digital design]
 context: Course project at BUET
 image: /uploads/hamming-correction.webp
 imageAlt: The error correction panel, breadboards with red and green lights and many jumper wires

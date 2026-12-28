@@ -4,6 +4,7 @@ summary: Machine-learning models that warn when a power system is close to volta
 order: 9
 year: "2024"
 color: blue
+areas: [Machine learning]
 context: Course project at BUET
 numbers: []
 links:

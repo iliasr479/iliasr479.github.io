@@ -4,6 +4,7 @@ import MacDemo from '../components/MacDemo.astro';
 import ChipStages from '../components/ChipStages.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import profile from '../data/profile.json';
+import travel from '../data/travel.json';
 import { getProjects, getPublications, getNews, monthYear } from '../lib';
 
 const projects = await getProjects();
@@ -19,10 +20,12 @@ const tiles = [
   ['Research', '/research/', 'pink', 'AI accelerators, in-memory computing, and what comes after', true, '/uploads/chip-4-routing.webp'],
   ['Publications', '/publications/', 'teal', `${done} papers out${review ? `, ${review} more under review` : ''}`, false],
   ['Projects', '/projects/', 'yellow', 'MAC unit, 2D gas sensor, RF amplifier, smart helmet and more', true, '/uploads/hamming-correction.webp'],
+  ['Experience', '/experience/', 'blue', 'Education, research, work, skills and awards', false],
   ['Teaching', '/teaching/', 'violet', 'Physics for school and admission students, in Bengali', false],
-  ['Leadership', '/leadership/', 'blue', 'IEEE, media club and environment work at BUET', false],
-  ['About me', '/about/', 'orange', 'How I got here, where I am going, and where I have travelled', false],
-  ['CV', '/cv/', 'violet', 'Read it here or download the PDF', false],
+  ['Leadership', '/leadership/', 'pink', 'IEEE, media club and environment work at BUET', false],
+  ['CV', '/cv/', 'yellow', 'Read it here or download the PDF', false],
+  ['About me', '/about/', 'orange', 'How I got here and what I want to do next', false],
+  ['Travel', '/travel/', 'teal', `${travel.districts.length} of the 64 districts of Bangladesh, and India from Kolkata to Ladakh`, false],
 ] as const;
 ---
 <Base>

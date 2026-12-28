@@ -4,6 +4,7 @@ summary: My undergraduate thesis. A computer study of whether a single layer of 
 order: 2
 year: "2026"
 color: teal
+areas: [Materials and devices]
 context: Undergraduate thesis at BUET, defended June 2026
 team: Ilias Ahmad, M. Al Hadi Nafis, A. Abtahi, supervised by Prof. Mohammad Jahangir Alam
 role: First author of the paper that came from it, now under review.

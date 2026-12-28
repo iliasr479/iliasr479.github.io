@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import TravelMap from '../components/TravelMap.astro';
 import profile from '../data/profile.json';
 ---
 <Base title="About me" description={`About ${profile.name}.`}>
@@ -10,12 +9,11 @@ import profile from '../data/profile.json';
     <div class:list={[{ columns: profile.photo }]}>
       <div class="prose">
         {profile.about.split(/\n\s*\n/).map((t) => <p>{t}</p>)}
-        {profile.outside && <><h2>Outside the lab</h2>{profile.outside.split(/\n\s*\n/).map((t) => <p>{t}</p>)}</>}
+        {profile.outside && <><h2>Outside the lab</h2>{profile.outside.split(/\n\s*\n/).map((t) => <p>{t}</p>)}<p><a href="/travel/">See where I have travelled</a></p></>}
         <h2>Get in touch</h2>
         <p>{profile.lookingFor}. The best way to reach me is <a href={`mailto:${profile.email}`}>by email</a>.</p>
       </div>
       {profile.photo && <img src={profile.photo} alt={profile.photoAlt || `Portrait of ${profile.name}`} />}
     </div>
-    <TravelMap />
   </div>
 </Base>

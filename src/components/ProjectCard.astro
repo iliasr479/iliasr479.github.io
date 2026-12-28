@@ -1,9 +1,9 @@
 ---
 const { project, heading: H = 'h2' } = Astro.props;
-const { title, summary, image, year, color, context } = project.data;
+const { title, summary, image, year, color, context, areas } = project.data;
 const when = context?.includes(year) ? context : [context, year].filter(Boolean).join(', ');
 ---
-<a class:list={['card', color, { plain: !image }]} href={`/projects/${project.id}/`}>
+<a class:list={['card', color, { plain: !image }]} href={`/projects/${project.id}/`} data-areas={areas.join('|')}>
   {image && <img src={image} alt="" loading="lazy" />}
   <div><H>{title}</H>{summary}<small>{when}</small></div>
 </a>

@@ -4,6 +4,7 @@ summary: A small mopping robot that runs by itself or by Bluetooth from a phone.
 order: 6
 year: "2025"
 color: violet
+areas: [Embedded systems]
 context: Paper at IEEE RAAICON 2025
 team: Mohammad Al Hosan Kanon, Ilias Ahmad, D. A. Saha, M. Al Amin, N. Tasnim, P. Mobarak
 image: /uploads/floor-robot-top.webp
