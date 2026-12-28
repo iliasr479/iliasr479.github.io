@@ -1,6 +1,6 @@
 ---
-title: Sensing toxic gas with one layer of atoms
-summary: My undergraduate thesis. A computer study of whether a single layer of WS₂, doped with iridium, could sense CO, NO₂ and SO₂ at high temperature.
+title: "Sensing toxic gas with WS₂, my thesis"
+summary: "For my undergraduate thesis I used simulation to see if one layer of WS₂, doped with iridium, can sense CO, NO₂ and SO₂ at high temperature."
 order: 2
 year: "2026"
 color: teal
@@ -19,18 +19,18 @@ links:
   - { label: See the overview on GitHub, url: "https://github.com/iliasr479/WS2-Gas-Sensing-Thesis" }
 gallery: []
 ---
-Tungsten disulfide can be made as a sheet one layer thick. Almost all of it is surface, so a gas molecule landing on it can change how it carries current. That makes it interesting for gas sensors.
+WS₂ (tungsten disulfide) can be made only one layer thick. So when a gas molecule sits on it, the way it carries current can change. This is why people are interested in it for gas sensors.
 
 ## The question
 
-Can one doped sheet tell several toxic gases apart, and let go of them again so the sensor can be reused, in a hot environment?
+Can one doped layer tell different toxic gases apart in a hot environment? And can it release the gas again, so that the sensor can be used many times?
 
 ## What we did
 
-We used density functional theory to place each gas on the iridium-doped sheet and calculate how strongly it holds on, how the electrons rearrange, and how fast the sheet should recover.
+We used density functional theory. We placed each gas on the iridium-doped layer and calculated how strongly it holds the gas, how the electrons move, and how fast the layer should recover.
 
-## What came out
+## What we found
 
-Each gas leaves a different electronic mark on the sheet. Based on that, we proposed a transistor with a suspended gate that could read the difference.
+Each gas changes the electronic properties of the layer in a different way. From this, we proposed a transistor with a suspended gate that could read the difference.
 
-This is a simulation study. The sensor has not been built. The full numbers will go here once the paper is published.
+This is only a simulation study. We have not built the sensor. I will add the full numbers here after the paper is published.

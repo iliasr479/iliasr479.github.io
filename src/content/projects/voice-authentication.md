@@ -1,6 +1,6 @@
 ---
 title: Bengali voice login
-summary: A MATLAB system that checks a person's identity from recorded Bengali speech.
+summary: "A MATLAB system that checks who is speaking from recorded Bengali speech."
 order: 11
 year: "2024"
 color: pink
@@ -14,4 +14,6 @@ links:
   - { label: See the project files, url: "https://github.com/iliasr479/Bengali-Voice-Login" }
 gallery: []
 ---
-A signal-processing pipeline in MATLAB that compares a Bengali voice sample with stored recordings before allowing access. It was built as a model of a bank security step.
+We made this in MATLAB as a model of a bank security system. It compares a Bengali voice sample with the stored recordings, and gives access only if they match.
+
+For the data, we had to record our voices again and again. We also changed the algorithm and the code many times before it worked.

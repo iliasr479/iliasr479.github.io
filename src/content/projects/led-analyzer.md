@@ -1,6 +1,6 @@
 ---
-title: PhotonIQ, an LED tester
-summary: A low-cost bench that measures an LED and uses machine learning to sort it by color and quality.
+title: "PhotonIQ, an LED tester"
+summary: "A low-cost setup that measures an LED and uses machine learning to sort it by color and quality."
 order: 5
 year: "2026"
 color: blue
@@ -18,6 +18,6 @@ gallery:
   - { image: /uploads/led-dark-box.webp, caption: The sensors inside the dark box that keeps room light out }
   - { image: /uploads/led-bench.webp, caption: The whole tester with its lid off }
 ---
-Two LEDs can look the same and still differ in quality. We found no ready dataset for this problem, so we built the instrument and measured the LEDs ourselves.
+Two LEDs can look the same but have different quality. We could not find any ready dataset for this, so we built the measurement setup and collected the data ourselves.
 
-The paper tests the models on LEDs they have never seen, not just on new readings of the same ones. That is the harder and fairer test.
+In the paper, we test the models on LEDs that they have never seen before, not only on new readings of the same LEDs. This is harder, but it is a fairer test.

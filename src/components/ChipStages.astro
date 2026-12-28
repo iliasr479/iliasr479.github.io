@@ -2,11 +2,11 @@
 // The real OpenROAD pictures of the 130 nm MAC chip, one per step of the flow.
 // Every picture is cropped to the same frame, so stepping through them looks like the chip filling up.
 const stages = [
-  { id: '1-floorplan', name: 'Floorplan', text: 'The pad ring, the power grid and an empty core. Nothing computes yet.', zoom: true },
-  { id: '2-placement', name: 'Placement', text: 'The logic cells find their places. The pale cloud right of center is the MAC unit.', zoom: true },
+  { id: '1-floorplan', name: 'Floorplan', text: 'The pad ring, the power grid and an empty core.', zoom: true },
+  { id: '2-placement', name: 'Placement', text: 'The tool places the logic cells. The pale area right of center is the MAC unit.', zoom: true },
   { id: '3-clock', name: 'Clock', text: 'A tree of wires, in red and orange, carries the clock to every register. The pad ring is hidden in this view.', zoom: false },
-  { id: '4-routing', name: 'Routing', text: 'Metal wires join the cells to each other and out to the pads.', zoom: true },
-  { id: '5-layout', name: 'Layout', text: 'All layers together in the final layout file.', zoom: true },
+  { id: '4-routing', name: 'Routing', text: 'Metal wires connect the cells to each other and to the pads.', zoom: true },
+  { id: '5-layout', name: 'Layout', text: 'The final layout, with all the layers together.', zoom: true },
 ];
 const src = (id: string, large = false) => `/uploads/chip-${id}${large ? '-large' : ''}.webp`;
 const { title } = Astro.props;

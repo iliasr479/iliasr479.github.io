@@ -1,6 +1,6 @@
 ---
-title: Biometrics and crime, a report
-summary: A group report on how fingerprints, faces and voices are used against crime, and what that means for privacy.
+title: "Report on biometrics and crime"
+summary: "A group report on how fingerprints, faces and voices are used against crime, and what it means for privacy."
 order: 16
 year: "2023"
 color: violet
@@ -13,4 +13,4 @@ links:
   - { label: See the summary, url: "https://github.com/iliasr479/Biometrics-Report" }
 gallery: []
 ---
-The report compares the main methods, how often they go wrong, and where they are used, with a section on Bangladesh. Our main point is that biometrics can help identify people, but it does not prevent crime by itself. That depends on how the data is managed, on clear privacy laws and on the justice system around it.
+In this report we compared the main methods, how often they make mistakes, and where they are used. There is also a part on Bangladesh. Our main point is that biometrics can help to identify people, but it cannot prevent crime by itself. It also needs good data management, clear privacy laws and a working justice system.

@@ -25,19 +25,19 @@
       "text": "GPA 5.00 out of 5.00."
     }
   ],
-  "admission": "In the 2020 university admission tests I placed 8th at Rajshahi University, 164th at Dhaka University, 196th at BUET and 224th in the joint test of the engineering universities. I went to BUET.",
+  "admission": "In the 2020 university admission tests I was 8th at Rajshahi University, 164th at Dhaka University, 196th at BUET and 224th in the joint test of the engineering universities. I went to BUET.",
   "research": [
     {
       "title": "AI accelerator and in-memory computing architectures",
       "place": "BUET, with Prof. A. B. M. Harun-Ur-Rashid",
       "dates": "Sep 2026 – present",
-      "text": "Energy-efficient hardware for AI workloads, with a focus on in-memory computing to cut the movement of data between memory and compute. Exploring accelerator dataflows and design trade-offs for deep neural network inference."
+      "text": "I work on hardware that can run AI with less energy. The main focus is in-memory computing, so that less data has to move between memory and compute. I am also studying accelerator dataflows and design trade-offs for deep neural network inference."
     },
     {
       "title": "First-principles study of iridium-doped WS₂",
       "place": "BUET, with Prof. Mohammad Jahangir Alam",
       "dates": "Feb 2025 – Jun 2026",
-      "text": "Density functional theory simulations of one layer of doped WS₂ for sensing CO, NO₂ and SO₂."
+      "text": "We used density functional theory to study one layer of doped WS₂ for sensing CO, NO₂ and SO₂."
     }
   ],
   "work": [
@@ -45,19 +45,19 @@
       "title": "Industrial trainee",
       "place": "THiNK Group",
       "dates": "16 – 21 Nov 2025",
-      "text": "Five days of on-site training in practical engineering and industry workflows."
+      "text": "Five days of on-site training. I saw practical engineering work and how the industry runs."
     },
     {
       "title": "Physics content writer and co-editor, part-time",
       "place": "Panjeree Publications",
       "dates": "May 2023 – Aug 2024",
-      "text": "Wrote physics material for the Made Easy series and co-edited the Electrical Engineering 1 textbook."
+      "text": "I wrote physics content for the Made Easy series and co-edited the Electrical Engineering 1 textbook."
     },
     {
       "title": "Online physics instructor, part-time",
       "place": "Academic & Admission Pathshala",
       "dates": "Aug 2022 – Dec 2024",
-      "text": "Taught physics for the HSC and for university admission, and prepared the lectures."
+      "text": "I taught physics for the HSC and for university admission, and prepared the lectures."
     }
   ],
   "skills": [

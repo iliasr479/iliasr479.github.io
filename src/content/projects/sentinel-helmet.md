@@ -1,6 +1,6 @@
 ---
 title: SentinelHelmet
-summary: A motorcycle that will not start unless the rider wears the helmet and is sober.
+summary: "A smart helmet system. The motorcycle does not start if the rider is not wearing the helmet or has been drinking."
 order: 4
 year: "2026"
 color: orange
@@ -23,17 +23,17 @@ gallery:
   - { image: /uploads/helmet-electronics.webp, caption: The helmet unit before it was covered }
   - { image: /uploads/helmet-bike-unit.webp, caption: The bike unit that listens to the helmet and controls the motor }
 ---
-A helmet only protects a rider who wears it. SentinelHelmet is two units that talk over an RF link: one in the helmet, one on the bike.
+Many riders do not wear a helmet, so we made a system where the bike will not start without it. There are two units, one in the helmet and one on the bike, and they talk over an RF link.
 
 ## How it works
 
-The helmet checks that the strap is closed and that the rider's breath is clear of alcohol. Only then does it send a signal to the bike. If the signal stops, the ignition locks in about half a second. Losing the link is treated as unsafe, so a fault never leaves the bike running by mistake.
+The helmet checks that the strap is closed and that the rider's breath is clear of alcohol. If both are fine, it sends a signal to the bike. If the signal stops, the ignition locks in about half a second. So if the link fails for any reason, the system takes it as unsafe and locks the bike.
 
 If the motion sensor detects a crash, the helmet sends a text message with its location. It does not need a smartphone.
 
 ## Test results
 
-These come from small, controlled tests, with 10 people and 52 staged crash events.
+We did small, controlled tests, with 10 people and 52 staged crash events.
 
 | Measure | Result |
 | --- | --- |

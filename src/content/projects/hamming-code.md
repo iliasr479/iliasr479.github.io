@@ -1,6 +1,6 @@
 ---
 title: Hamming code in hardware
-summary: An error-correcting encoder and decoder built from logic chips on a board.
+summary: "An error-correcting encoder and decoder that we built with logic chips on breadboards."
 order: 10
 year: "2024"
 color: violet
@@ -17,4 +17,6 @@ links:
 gallery:
   - { image: /uploads/hamming-parity.webp, caption: The lights that show the received parity bits }
 ---
-A (12,8) Hamming encoder and decoder made from XOR and decoder chips. Switches flip a bit on purpose, and the circuit finds and corrects any single wrong bit in real time.
+We built a (12,8) Hamming encoder and decoder with XOR and decoder chips. You can flip a bit with a switch, and the circuit finds the wrong bit and corrects it in real time. It can correct any single wrong bit.
+
+It was a hardware project, so we had to make one connection after another from the beginning. When the LEDs were not working at first, we were all scared. But in the end it worked.

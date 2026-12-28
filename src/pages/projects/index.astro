@@ -7,7 +7,7 @@ const projects = await getProjects();
 const areas = [...new Set(projects.flatMap((p) => p.data.areas))];
 ---
 <Base title="Projects" description="Chips, circuits, sensors and robots by Ilias Ahmad.">
-  <PageHead title="Projects" color="yellow" text="From chip layouts to things you can hold. Most were built together with classmates." />
+  <PageHead title="Projects" color="yellow" text="Chips, circuits, robots and some course projects. I did most of them with my classmates." />
   <div class="wrap body">
     {areas.length > 1 && (
       <div class="chips" role="group" aria-label="Show projects by area" data-filter hidden>

@@ -1,6 +1,6 @@
 ---
-title: A MAC unit, built twice
-summary: The same multiply-accumulate design, taken to layout on a commercial 45 nm flow and on an open-source 130 nm flow, then compared.
+title: "MAC unit, from RTL to layout"
+summary: "We took one multiply-accumulate design to layout two times, with a commercial 45 nm flow and an open-source 130 nm flow, and compared them."
 order: 1
 year: "2026"
 color: pink
@@ -26,15 +26,15 @@ gallery:
   - { image: /uploads/mac-openroad-chip.webp, caption: "The 130 nm version from the open-source flow, with its pad ring" }
   - { image: /uploads/mac-openroad-core.webp, caption: "The same design from the open-source flow, 130 nm, core only" }
 ---
-A multiply-accumulate unit multiplies two numbers and adds the result to a running total. AI workloads are mostly this one step, repeated billions of times, so it is a good place to learn how a chip is really made.
+A multiply-accumulate (MAC) unit multiplies two numbers and adds the result to a running total. AI does this same step billions of times. We started this as our VLSI lab project, and later it became a paper.
 
 ## The design
 
-The unit has a parameterized width, signed and unsigned modes, a three-stage datapath and a ready/valid handshake. At 16 bits it carries a 40-bit accumulator. A constrained-random testbench reached all 288 cross-coverage bins in 50,000 cycles.
+Our MAC unit has a parameterized width, signed and unsigned modes, a three-stage datapath and a ready/valid handshake. At 16 bits it carries a 40-bit accumulator. A constrained-random testbench reached all 288 cross-coverage bins in 50,000 cycles.
 
-## How tight can the core get?
+## How small can the core be?
 
-In the commercial flow we kept shrinking the core until timing failed. The best size that still met timing was 47 × 47 µm.
+In the commercial flow we made the core smaller again and again until the timing failed. The smallest size that still met timing was 47 × 47 µm.
 
 | Core side | Density | Timing |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ In the commercial flow we kept shrinking the core until timing failed. The best 
 | **47 µm** | **94.5%** | **Met** |
 | 46 µm | 98.4% | Failed by 0.406 ns |
 
-## Two flows, one design
+## Comparing the two flows
 
 | | Commercial, 45 nm | Open source, 130 nm |
 | --- | --- | --- |
@@ -54,6 +54,6 @@ In the commercial flow we kept shrinking the core until timing failed. The best 
 | Cells after synthesis, 16-bit | 778 | 3,652 |
 | RTL to layout | about 1.5 hours | about 7 minutes |
 
-The gap in cell count grows with width: 3.7 times at 8 bits, 4.7 at 16 and 6.1 at 32. The two processes are different, so these numbers compare whole flows, not tools alone.
+The open-source flow used 3.7 times as many cells at 8 bits, 4.7 times at 16 bits and 6.1 times at 32 bits. But the two processes are different, so this compares the whole flows, not only the tools.
 
-These are finished layouts, not manufactured chips.
+These are finished layouts. We have not manufactured the chip.

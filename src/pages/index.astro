@@ -17,15 +17,15 @@ const top = projects.slice(0, 3);
 // After them, the next three that have a picture.
 const rest = projects.slice(3).filter((p) => p.data.image).slice(0, 3);
 const tiles = [
-  ['Research', '/research/', 'pink', 'AI accelerators, in-memory computing, and what comes after', true, '/uploads/chip-4-routing.webp'],
+  ['Research', '/research/', 'pink', 'AI accelerators, in-memory computing and more', true, '/uploads/chip-4-routing.webp'],
   ['Publications', '/publications/', 'teal', `${done} papers out${pending ? `, ${pending} more on the way` : ''}`, false],
   ['Projects', '/projects/', 'yellow', 'MAC unit, 2D gas sensor, RF amplifier, smart helmet and more', true, '/uploads/hamming-correction.webp'],
   ['Experience', '/experience/', 'blue', 'Education, research, work, skills and awards', false],
   ['Teaching', '/teaching/', 'violet', 'Physics for school and admission students, in Bengali', false],
   ['Leadership', '/leadership/', 'pink', 'IEEE, media club and environment work at BUET', false],
   ['CV', '/cv/', 'yellow', 'Read it here or download the PDF', false],
-  ['About me', '/about/', 'orange', 'How I got here and what I want to do next', false],
-  ['Creative work', '/creative/', 'pink', 'Videos I edited, and an interview', false],
+  ['About me', '/about/', 'orange', 'What I have done and what I want to do next', false],
+  ['Creative work', '/creative/', 'pink', 'Videos I edited and an interview I took', false],
   ['Travel', '/travel/', 'teal', `${travel.districts.length} of the 64 districts of Bangladesh, and India from Kolkata to Ladakh`, false],
 ] as const;
 ---
@@ -50,7 +50,7 @@ const tiles = [
   )}
 
   <nav class="wrap" aria-label="Site map, drawn as a chip" style="padding-bottom:60px">
-    <p class="hint">The rest of this site is laid out like a chip. Pick a block to go inside.</p>
+    <p class="hint">I made this part like a chip floorplan. Click any block to open that page.</p>
     <div class="die">
       <div class="pads" aria-hidden="true"></div>
       <div class="floorplan">
@@ -89,7 +89,7 @@ const tiles = [
 
   {rest.length > 0 && (
     <section class="wrap section">
-      <h2>More things I have built</h2>
+      <h2>More of my projects</h2>
       <div class="cards">{rest.map((project) => <ProjectCard project={project} heading="h3" />)}</div>
       <p class="after"><a href="/projects/">See all {projects.length} projects</a></p>
     </section>

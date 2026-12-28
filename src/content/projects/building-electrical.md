@@ -1,6 +1,6 @@
 ---
 title: Electrical design of a high-rise building
-summary: Lighting, wiring, distribution boards, substation and lightning protection for a residential building.
+summary: "We designed the lighting, wiring, distribution boards, substation and lightning protection of a residential building."
 order: 12
 year: "2026"
 color: teal
@@ -19,6 +19,6 @@ gallery:
   - { image: /uploads/building-conduits.webp, caption: The conduit routes for a typical floor }
   - { image: /uploads/building-board.webp, caption: The distribution board for a typical floor }
 ---
-The building has ten typical floors, a ground floor, a basement and a rooftop. We worked out the lights and fans each room needs, then the wiring, the breakers and the cables up to the main board. The calculations follow the Bangladesh National Building Code 2020.
+The building has ten typical floors, a ground floor, a basement and a rooftop. First we calculated how many lights and fans each room needs. Then we did the wiring, the breakers and the cables up to the main board. We followed the Bangladesh National Building Code 2020.
 
-The design ends with the substation: a 567 kVA transformer, a 25 kW backup generator and power factor correction. This is a student design and has not been approved for construction.
+For the substation we chose a 567 kVA transformer, a 25 kW backup generator and power factor correction. This is a student design. It has not been approved for construction.

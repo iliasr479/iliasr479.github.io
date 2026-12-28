@@ -10,7 +10,7 @@ import { profileLinks } from '../lib';
     <section class="stack">
       <h2>Write to me</h2>
       <p>Email is the best way to reach me: <a href={`mailto:${profile.email}`}>{profile.email}</a></p>
-      {profile.messageForm && <p>If you would rather not use email, <a href={profile.messageForm}>send me a message with this form</a>.</p>}
+      {profile.messageForm && <p>You can also <a href={profile.messageForm}>write to me with this form</a>.</p>}
       <p>{profile.affiliation}<br />{profile.location}</p>
     </section>
     <section class="stack">

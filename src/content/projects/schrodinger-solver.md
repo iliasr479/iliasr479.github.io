@@ -1,6 +1,6 @@
 ---
 title: Schrödinger equation solver
-summary: A MATLAB program that finds the energy levels and wavefunctions of an electron in a quantum well.
+summary: "A MATLAB program that finds the energy levels and wavefunctions of an electron in a quantum well."
 order: 15
 year: "2023"
 color: blue
@@ -17,4 +17,4 @@ links:
   - { label: See the code, url: "https://github.com/iliasr479/Schrodinger-Equation-Solver" }
 gallery: []
 ---
-The program writes the time-independent Schrödinger equation on a grid of points. That turns it into a matrix: the eigenvalues are the allowed energies, and the eigenvectors are the wavefunctions. It handles finite and infinite wells.
+We solved the time-independent Schrödinger equation with a numerical method. The program writes the equation on a grid of points, and it becomes a matrix. The eigenvalues are the allowed energies and the eigenvectors are the wavefunctions. It works for both finite and infinite wells.

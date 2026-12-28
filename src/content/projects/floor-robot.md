@@ -1,6 +1,6 @@
 ---
-title: Floor-cleaning robot
-summary: A small mopping robot that runs by itself or by Bluetooth from a phone.
+title: "Mop Bot, a floor-cleaning robot"
+summary: "A small mopping robot. It can run by itself, or you can control it from a phone with Bluetooth."
 order: 6
 year: "2025"
 color: violet
@@ -22,4 +22,4 @@ links:
   - { label: See the code, url: "https://github.com/iliasr479/Mop-Bot-An-Autonomous-Floor-Cleaner" }
 gallery: []
 ---
-Two spinning mop heads sit at the front of a four-wheeled base. In automatic mode the robot finds its own way. In manual mode a person drives it over Bluetooth.
+The robot has four wheels and two spinning mops at the front. In automatic mode it finds its own way. In manual mode you drive it over Bluetooth.

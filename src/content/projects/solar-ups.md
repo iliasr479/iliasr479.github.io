@@ -1,6 +1,6 @@
 ---
-title: Solar-charged backup supply
-summary: A small uninterruptible power supply that charges a 12 V battery from a solar panel and turns it into AC.
+title: "Solar UPS"
+summary: "A small backup power supply. It charges a 12 V battery from a solar panel and makes AC from it."
 order: 8
 year: "2025"
 color: orange
@@ -20,4 +20,4 @@ links:
   - { label: See the project files, url: "https://github.com/iliasr479/Smart-Grid-Type-UPS" }
 gallery: []
 ---
-The supply charges a 12 V battery from a solar panel. A push-pull inverter then turns the battery's DC into AC for the load, here a light bulb.
+A solar panel charges a 12 V battery. Then a push-pull inverter turns the DC of the battery into AC. We used it to light a bulb.

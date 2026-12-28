@@ -1,10 +1,26 @@
 {
-  "question": "How do we feed the multiplier without moving so much data?",
-  "intro": "In today's AI hardware, much of the time and energy goes into moving data to and from memory, not into the arithmetic. I want to help build AI hardware that is more efficient, faster and more reliable.",
+  "question": "How can AI chips move less data?",
+  "intro": "In today's AI hardware, a lot of time and energy goes into moving data to and from memory, not into the math itself. I want to work on this problem and help make AI hardware more efficient, faster and more reliable.",
   "topics": [
-    { "title": "AI accelerators", "text": "Chips built for one kind of job can do it with far less waste than a general processor. I am interested in the compute array and in the dataflow that keeps it busy.", "state": "Working on it now" },
-    { "title": "In-memory computing", "text": "If moving data is the expensive part, one answer is to do the arithmetic where the data already sits. This is part of my work as a research assistant with Prof. A. B. M. Harun-Ur-Rashid at BUET.", "state": "Working on it now" },
-    { "title": "Chiplets", "text": "A single die can only grow so far. Splitting a system into smaller dies that work together is one way past that limit.", "state": "Where I want to go" },
-    { "title": "Photonic processors", "text": "Light can carry data, and do some of the computing, in ways that wires cannot. My undergraduate major was Electronics and Photonics.", "state": "Where I want to go" }
+    {
+      "title": "AI accelerators",
+      "text": "A chip made for one kind of job wastes much less than a general processor. I am interested in the part that does the calculation, and in how to keep it busy with data.",
+      "state": "Working on it now"
+    },
+    {
+      "title": "In-memory computing",
+      "text": "If moving data costs so much, why not do the calculation inside the memory? This is part of my work as a research assistant with Prof. A. B. M. Harun-Ur-Rashid at BUET.",
+      "state": "Working on it now"
+    },
+    {
+      "title": "Chiplets",
+      "text": "We cannot keep making a single chip bigger. One way is to split it into smaller chips that work together. I want to learn more about this.",
+      "state": "Where I want to go"
+    },
+    {
+      "title": "Photonic processors",
+      "text": "Light can carry data, and it can also do some of the computing. My major at BUET was Electronics and Photonics, so I want to go in this direction too.",
+      "state": "Where I want to go"
+    }
   ]
 }

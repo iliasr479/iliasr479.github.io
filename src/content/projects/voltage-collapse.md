@@ -1,6 +1,6 @@
 ---
 title: Predicting voltage collapse
-summary: Machine-learning models that warn when a power system is close to voltage collapse.
+summary: "Machine learning models that warn when a power system is close to voltage collapse."
 order: 9
 year: "2024"
 color: blue
@@ -14,4 +14,4 @@ links:
   - { label: See the code, url: "https://github.com/iliasr479/Voltage-Collapse-Prediction-Using-Machine-Learning-" }
 gallery: []
 ---
-We built our own dataset of power-system states and compared several scikit-learn models on it, to see which could best tell a safe state from one heading for collapse.
+This was the most challenging project of that semester for our group. We made our own dataset of power system states and tried several scikit-learn models on it, to see which one can best tell a safe state from one that is going to collapse.

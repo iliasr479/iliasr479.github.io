@@ -1,6 +1,6 @@
 ---
-title: A 433 MHz power amplifier
-summary: A Class-A RF amplifier designed and simulated at transistor level in a 90 nm process kit.
+title: "433 MHz RF amplifier"
+summary: "A Class-A RF amplifier that we designed and simulated at transistor level in a 90 nm process kit."
 order: 3
 year: "2026"
 color: yellow
@@ -23,11 +23,11 @@ links:
 gallery:
   - { image: /uploads/rf-gain.webp, caption: "Simulated gain against frequency, peaking at 433 MHz" }
 ---
-433 MHz is a common band for small wireless devices such as remote controls and sensors. The power amplifier is the last stage before the antenna, and it decides how far the signal goes and how fast the battery drains.
+Many small wireless devices, like remote controls and sensors, use 433 MHz. The power amplifier is the last stage before the antenna. So the range of the signal and the battery life depend a lot on it.
 
 ## The circuit
 
-A single common-emitter stage using an NPN transistor from Cadence's 90 nm generic kit, with matching networks at the input and the output. All of it was designed and simulated in Cadence Virtuoso.
+It has a single common-emitter stage with an NPN transistor from Cadence's 90 nm generic kit, and matching networks at the input and the output. We designed and simulated the published version in Cadence Virtuoso.
 
 ## Simulated results at 433 MHz
 

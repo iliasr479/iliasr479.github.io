@@ -1,5 +1,5 @@
 {
-  "intro": "I have been to {visited} of the {total} districts of Bangladesh so far, in all eight divisions.",
+  "intro": "So far I have been to {visited} of the {total} districts of Bangladesh, and to all eight divisions.",
   "districts": [
     "Gazipur",
     "Gopalganj",
@@ -39,57 +39,57 @@
     "Netrokona",
     "Mymensingh"
   ],
-  "placesTitle": "A few of the places",
+  "placesTitle": "Some of the places",
   "places": [
     {
       "name": "Sajek Valley",
       "area": "Rangamati",
-      "text": "A ridge of hills in the far east of the country, close to the Indian border.",
+      "text": "Hills in the far east of Bangladesh, close to the Indian border.",
       "lat": 23.382,
       "lon": 92.294
     },
     {
       "name": "Lalbagh Fort",
       "area": "Dhaka",
-      "text": "A 17th-century Mughal fort in the old city that was never finished.",
+      "text": "A 17th-century Mughal fort in old Dhaka. It was never finished.",
       "lat": 23.719,
       "lon": 90.388
     },
     {
       "name": "Paharpur",
       "area": "Naogaon",
-      "text": "The ruins of an 8th-century Buddhist monastery, now a UNESCO World Heritage Site.",
+      "text": "The ruins of an 8th-century Buddhist monastery. It is a UNESCO World Heritage Site.",
       "lat": 25.031,
       "lon": 88.977
     },
     {
       "name": "Hasaigari Bil",
       "area": "Naogaon",
-      "text": "Open water and wind, best seen from a boat.",
+      "text": "Water and wind on every side. Go by boat if you can.",
       "lat": 24.75,
       "lon": 88.87
     },
     {
       "name": "Jahangirnagar University lake",
       "area": "Savar",
-      "text": "A quiet, tree-lined lake full of water lilies.",
+      "text": "A quiet lake on the campus, full of water lilies.",
       "lat": 23.882,
       "lon": 90.267
     },
     {
       "name": "Gazipur",
       "area": "Gazipur",
-      "text": "A green weekend escape just north of Dhaka.",
+      "text": "A green place just north of Dhaka, good for a weekend.",
       "lat": 24.0,
       "lon": 90.42
     }
   ],
   "abroadTitle": "India",
-  "abroadIntro": "From the plains of Bengal to the mountains of Ladakh, some of it on a bike.",
+  "abroadIntro": "I have also been to India, from Kolkata to Ladakh. In Kashmir and Ladakh I rode a bike.",
   "abroad": [
     {
       "name": "West Bengal",
-      "text": "Kolkata, with its many historic places, and Darjeeling up in the hills."
+      "text": "Kolkata, with its many historic places, and Darjeeling in the hills."
     },
     {
       "name": "Sikkim",
@@ -101,15 +101,15 @@
     },
     {
       "name": "Agra",
-      "text": "For the Taj Mahal."
+      "text": "I went to see the Taj Mahal."
     },
     {
       "name": "Jammu and Kashmir",
-      "text": "Rode a bike through different parts of Kashmir."
+      "text": "I rode a bike in different parts of Kashmir."
     },
     {
       "name": "Ladakh",
-      "text": "Rode a bike here too."
+      "text": "I rode a bike here too."
     }
   ]
 }

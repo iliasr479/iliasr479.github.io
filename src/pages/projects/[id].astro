@@ -33,7 +33,7 @@ const { Content } = await render(project);
         </dl>
       </aside>
     </div>
-    {project.id === 'mac-unit' && <section class="more split"><div><h2>Watch the chip fill up</h2><p>These are the real pictures from the open-source flow, in the order the tools made them. Step through them, or move the mouse over the chip to look closer.</p></div><ChipStages /></section>}
+    {project.id === 'mac-unit' && <section class="more split"><div><h2>See how the chip was made</h2><p>These are the real pictures from our open-source flow, step by step. Click each step, or move the mouse over the chip to zoom in.</p></div><ChipStages /></section>}
     {p.video && <figure class="clip"><video src={p.video} controls muted loop playsinline preload="metadata"></video>{p.videoCaption && <figcaption>{p.videoCaption}</figcaption>}</figure>}
     {p.videos.length > 0 && <section class="more"><h2 class="watch">Watch it</h2><VideoCards videos={p.videos} color={p.color} /></section>}
     {p.gallery.length > 0 && (

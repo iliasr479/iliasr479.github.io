@@ -1,6 +1,6 @@
 ---
-title: A transformer, wound and tested
-summary: A 200 VA, 220 V to 165 V transformer that we designed, wound, assembled and tested in the lab.
+title: "Single-phase transformer"
+summary: "A 200 VA, 220 V to 165 V transformer. We designed it, wound it, and tested it in the lab."
 order: 13
 year: "2023"
 color: yellow
@@ -18,6 +18,6 @@ links:
   - { label: See the project files, url: "https://github.com/iliasr479/Single-Phase-Transformer" }
 gallery: []
 ---
-The core sheets came from old transformers to save money, which cost a little efficiency. We wound the coils on a winding machine, 460 turns on one side and 345 on the other.
+We used core sheets from old transformers to save money, so we lost a little efficiency. We wound the coils on a winding machine, 460 turns on one side and 345 on the other.
 
-Open-circuit and short-circuit tests gave the equivalent circuit. From it, the calculated efficiency at full load is 88.3% at unity power factor.
+Then we did the open-circuit and short-circuit tests and found the equivalent circuit. From that, the calculated full-load efficiency is 88.3% at unity power factor.
